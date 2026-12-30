@@ -1,0 +1,149 @@
+package io.github.aedev.flow.ui.screens.settings.playback
+
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.BatteryAlert
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.aedev.flow.R
+import io.github.aedev.flow.data.local.PlayerRelatedCardStyle
+import io.github.aedev.flow.data.local.SeekIndicatorStyle
+import io.github.aedev.flow.data.local.SpeedSwipeSide
+import io.github.aedev.flow.service.SessionLyricDelay
+import io.github.aedev.flow.ui.components.equalizer.equalizerSummary
+import io.github.aedev.flow.ui.components.settings.SettingsDestination
+import io.github.aedev.flow.ui.components.settings.SettingsListScope
+import io.github.aedev.flow.ui.components.settings.SettingsTarget
+import io.github.aedev.flow.ui.components.settings.SettingsToggleGroupRow
+import io.github.aedev.flow.ui.components.settings.choice
+import io.github.aedev.flow.ui.components.settings.isNew
+import io.github.aedev.flow.ui.components.settings.nav
+import io.github.aedev.flow.ui.components.settings.slider
+import io.github.aedev.flow.ui.components.settings.switch
+import io.github.aedev.flow.ui.components.settings.toggleGroup
+import io.github.aedev.flow.ui.components.shared.FlowNavRow
+import io.github.aedev.flow.ui.components.shared.FlowSwitchRow
+import io.github.aedev.flow.ui.components.shared.FlowToggleOption
+import io.github.aedev.flow.ui.screens.settings.index.DestinationIndex
+import io.github.aedev.flow.ui.screens.settings.index.PlaybackCrossfadeIndex
+import io.github.aedev.flow.ui.screens.settings.index.PlaybackGesturesIndex
+import io.github.aedev.flow.ui.screens.settings.index.PlaybackIndex
+import io.github.aedev.flow.ui.screens.settings.index.PlaybackLyricsIndex
+import java.util.Locale
+import kotlin.math.abs
+
+private const val UNLIMITED_TITLE_LINES = 0
+private const val MS_PER_SECOND = 1000f
+
+internal fun SettingsListScope.playbackSections(
+    viewModel: PlaybackSettingsViewModel,
+    state: PlaybackStructure,
+    openDialog: (PlaybackDialog) -> Unit,
+    onNavigate: (SettingsTarget) -> Unit,
+    onAllowBackground: () -> Unit,
+) {
+    group(key = "playback.general", header = R.string.playback_header) {
+        switch(PlaybackIndex.backgroundPlay, viewModel.backgroundPlay, viewModel::setBackgroundPlay)
+        switch(PlaybackIndex.keepPlayingAfterSwipe, viewModel.keepPlayingAfterSwipe, viewModel::setKeepPlayingAfterSwipe)
+        if (state.backgroundRestricted) {
+            row("playback.background_restricted") { shape ->
+                FlowNavRow(
+                    title = stringResource(R.string.playback_background_restricted_title),
+                    supportingText = stringResource(R.string.playback_background_restricted_subtitle),
+                    leadingIcon = Icons.Outlined.BatteryAlert,
+                    showChevron = false,
+                    shape = shape,
+                    onClick = onAllowBackground,
+                )
+            }
+        }
+        switch(PlaybackIndex.autoplay, viewModel.autoplay, viewModel::setAutoplay, enabled = !state.loopAll)
+        switch(PlaybackIndex.queueAutoplay, viewModel.queueAutoplay, viewModel::setQueueAutoplay, enabled = !state.loopAll)
+    }
+    group(key = "playback.sound", header = R.string.eq_settings_section) {
+        nav(
+            DestinationIndex.entry(SettingsDestination.EQUALIZER),
+            onClick = { onNavigate(SettingsTarget(SettingsDestination.EQUALIZER)) },
+            valueText = { equalizerSummary() },
+        )
+        switch(PlaybackIndex.normalizeVolume, viewModel.normalizeVolume, viewModel::setNormalizeVolume)
+    }
+    group(key = "playback.speed", header = R.string.settings_section_speed) {
+        if (state.customSpeeds) {
+            row(PlaybackIndex.speedPresets.key) { shape -> SpeedPresetEditor(viewModel = viewModel, shape = shape) }
+        }
+    }
+    group(key = "playback.music", header = R.string.settings_section_music) {
+        switch(PlaybackIndex.musicNormalizeVolume, viewModel.musicNormalizeVolume, viewModel::setMusicNormalizeVolume)
+        if (state.crossfadeEnabled) {
+            choice(PlaybackCrossfadeIndex.crossfadeDuration, onClick = { openDialog(PlaybackDialog.CROSSFADE_DURATION) }) {
+                val ms by viewModel.crossfadeMs.collectAsStateWithLifecycle()
+                crossfadeDurationLabel(ms.toLong())
+            }
+            switch(PlaybackCrossfadeIndex.crossfadeOnAutoAdvance, viewModel.crossfadeOnAutoAdvance, viewModel::setCrossfadeOnAutoAdvance)
+            switch(PlaybackCrossfadeIndex.crossfadeOnManualSkip, viewModel.crossfadeOnManualSkip, viewModel::setCrossfadeOnManualSkip)
+            switch(PlaybackCrossfadeIndex.crossfadeKeepAlbums, viewModel.crossfadeKeepAlbums, viewModel::setCrossfadeKeepAlbums)
+            choice(PlaybackCrossfadeIndex.crossfadeCurve, onClick = { openDialog(PlaybackDialog.CROSSFADE_CURVE) }) {
+                val curve by viewModel.crossfadeCurve.collectAsStateWithLifecycle()
+                crossfadeCurveLabel(curve)
+            }
+        }
+        choice(
+            PlaybackCrossfadeIndex.trackGap,
+            enabled = !state.crossfadeEnabled,
+            onClick = { openDialog(PlaybackDialog.TRACK_GAP) },
+        ) {
+            if (state.crossfadeEnabled) {
+                stringResource(R.string.settings_track_gap_crossfade_on)
+            } else {
+                val ms by viewModel.trackGapMs.collectAsStateWithLifecycle()
+                trackGapLabel(ms.toLong())
+            }
+        }
+        if (state.trackGapOn && !state.crossfadeEnabled) {
+            switch(PlaybackCrossfadeIndex.trackGapKeepAlbums, viewModel.trackGapKeepAlbums, viewModel::setTrackGapKeepAlbums)
+        }
+        if (state.pauseFadeEnabled) {
+            choice(PlaybackCrossfadeIndex.pauseFadeDuration, onClick = { openDialog(PlaybackDialog.PAUSE_FADE_DURATION) }) {
+                val ms by viewModel.pauseFadeMs.collectAsStateWithLifecycle()
+                pauseFadeDurationLabel(ms.toLong())
+            }
+        }
+        switch(PlaybackIndex.resumeFromHeadphones, viewModel.resumeFromHeadphones, viewModel::setResumeFromHeadphones)
+        if (state.lyricsOnLockScreen) {
+            slider(
+                entry = PlaybackLyricsIndex.lyricsOnLockScreenTiming,
+                value = state.lyricsOnLockScreenDelayMs.toFloat(),
+                onValueCommitted = { viewModel.setLyricsOnLockScreenDelayMs(SessionLyricDelay.snap(it)) },
+                valueRange = -SessionLyricDelay.MAX_MS.toFloat()..SessionLyricDelay.MAX_MS.toFloat(),
+                steps = 2 * SessionLyricDelay.MAX_MS / SessionLyricDelay.STEP_MS - 1,
+                valueLabel = { lyricsTimingLabel(SessionLyricDelay.snap(it)) },
+                centered = true,
+            )
+        }
+        choice(PlaybackLyricsIndex.lyricsProviders, onClick = { openDialog(PlaybackDialog.LYRICS) }) {
+            val providers by viewModel.lyricsProviders.collectAsStateWithLifecycle()
+            pluralStringResource(
+                R.plurals.lyrics_providers_enabled,
+                providers.size,
+                providers.count { it.enabled },
+                providers.size,
+            )
+        }
+    }
+    group(key = "playback.advanced", header = R.string.settings_section_advanced) {
+        nav(DestinationIndex.entry(SettingsDestination.BUFFER), onClick = { onNavigate(SettingsTarget(SettingsDestination.BUFFER)) })
+    }
+}
+
+@Composable
+private fun lyricsTimingLabel(delayMs: Int): String {
+    val seconds = String.format(Locale.getDefault(), "%.1f", abs(delayMs) / MS_PER_SECOND)
+    return when {
+        delayMs < 0 -> stringResource(R.string.lyrics_timing_earlier, seconds)
+        delayMs > 0 -> stringResource(R.string.lyrics_timing_later, seconds)
+        else -> stringResource(R.string.lyrics_timing_on_time)
+    }
+}

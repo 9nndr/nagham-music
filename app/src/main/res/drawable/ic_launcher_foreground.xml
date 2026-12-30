@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle circular studio halo -->
+    <path
+        android:fillColor="#141DB984"
+        android:pathData="M54,20a34,34 0 1,0 0,68a34,34 0 1,0 0,-68z" />
+
+    <!-- Five balanced sonic waveform bars (Nagham identity) -->
+    <path
+        android:fillColor="#1DB984"
+        android:pathData="M31,47a3.5,3.5 0 0,1 7,0v14a3.5,3.5 0 0,1 -7,0z" />
+    <path
+        android:fillColor="#2BD49A"
+        android:pathData="M41.5,36a3.5,3.5 0 0,1 7,0v36a3.5,3.5 0 0,1 -7,0z" />
+    <path
+        android:fillColor="#F5B041"
+        android:pathData="M52,30a3.5,3.5 0 0,1 7,0v48a3.5,3.5 0 0,1 -7,0z" />
+    <path
+        android:fillColor="#2BD49A"
+        android:pathData="M62.5,39a3.5,3.5 0 0,1 7,0v30a3.5,3.5 0 0,1 -7,0z" />
+    <path
+        android:fillColor="#1DB984"
+        android:pathData="M73,49a3.5,3.5 0 0,1 7,0v10a3.5,3.5 0 0,1 -7,0z" />
+</vector>

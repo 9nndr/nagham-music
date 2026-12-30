@@ -1,0 +1,269 @@
+package io.github.aedev.flow.ui
+
+import androidx.compose.animation.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.media3.common.util.UnstableApi
+import androidx.navigation.NavGraphBuilder
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.navArgument
+import io.github.aedev.flow.data.local.PlaylistRepository
+import io.github.aedev.flow.data.localmedia.LocalMediaIds
+import io.github.aedev.flow.data.model.Video
+import io.github.aedev.flow.data.music.model.toMusicTrack
+import io.github.aedev.flow.data.music.model.toVideo
+import io.github.aedev.flow.data.shorts.queue.ShortsQueueSource
+import io.github.aedev.flow.ui.components.layout.LocalFlowBottomInsets
+import io.github.aedev.flow.ui.components.layout.navigation.FlowTab
+import io.github.aedev.flow.ui.components.layout.navigation.MediaNavigator
+import io.github.aedev.flow.ui.components.musicplayer.sheet.MusicPlayerSheetState
+import io.github.aedev.flow.ui.components.settings.LocalNewSettings
+import io.github.aedev.flow.ui.components.settings.SettingsDestination
+import io.github.aedev.flow.ui.components.settings.SettingsTarget
+import io.github.aedev.flow.ui.screens.channel.ChannelScreen
+import io.github.aedev.flow.ui.screens.equalizer.EqualizerScreen
+import io.github.aedev.flow.ui.screens.history.HistoryScreen
+import io.github.aedev.flow.ui.screens.home.HomeViewModel
+import io.github.aedev.flow.ui.screens.library.LibraryScreen
+import io.github.aedev.flow.ui.screens.music.sharedMusicPlayerViewModel
+import io.github.aedev.flow.ui.screens.notifications.NotificationScreen
+import io.github.aedev.flow.ui.screens.onboarding.OnboardingScreen
+import io.github.aedev.flow.ui.screens.playlists.PlaylistDetailScreen
+import io.github.aedev.flow.ui.screens.playlists.PlaylistsScreen
+import io.github.aedev.flow.ui.screens.recap.RecapScreen
+import io.github.aedev.flow.ui.screens.recap.story.RecapStoryScreen
+import io.github.aedev.flow.ui.screens.search.MAX_SEARCH_DEPTH
+import io.github.aedev.flow.ui.screens.search.SEARCH_DEPTH_ARG
+import io.github.aedev.flow.ui.screens.search.SEARCH_FILTERS_ARG
+import io.github.aedev.flow.ui.screens.search.SEARCH_QUERY_ARG
+import io.github.aedev.flow.ui.screens.search.SEARCH_ROUTE_PATTERN
+import io.github.aedev.flow.ui.screens.search.SearchScreen
+import io.github.aedev.flow.ui.screens.search.searchRoute
+import io.github.aedev.flow.ui.screens.settings.SettingsHost
+import io.github.aedev.flow.ui.screens.settings.rememberNewSettings
+import io.github.aedev.flow.ui.screens.settings.wellbeing.TIMES_UP_ROUTE
+import io.github.aedev.flow.ui.screens.settings.wellbeing.TimesUpScreen
+import io.github.aedev.flow.ui.screens.subscriptions.SubscriptionsScreen
+import io.github.aedev.flow.ui.screens.update.UPDATE_ROUTE
+import io.github.aedev.flow.ui.screens.update.UpdateScreen
+import kotlinx.coroutines.flow.first
+
+@UnstableApi
+fun NavGraphBuilder.flowAppGraph(
+    navController: NavHostController,
+    mediaNavigator: MediaNavigator,
+    currentRoute: MutableState<String>,
+    musicPlayerSheetState: MusicPlayerSheetState,
+    homeViewModel: HomeViewModel,
+    disableShortsPlayer: Boolean = false,
+    defaultStartRoute: String = "music",
+    onMusicStarted: () -> Unit = {},
+    openDownloads: () -> Unit = {},
+    openLocalMedia: () -> Unit = {},
+    searchExitTab: () -> FlowTab = { FlowTab.Music },
+    searchIsTab: () -> Boolean = { false },
+    showTopBarSearch: () -> Boolean = { true },
+) {
+    // Search is music search: the video search surface is gone.
+    val openSearch: () -> Unit = { navController.navigate("musicSearch") }
+
+    // =============================================
+    // ONBOARDING (First-time user experience)
+    // =============================================
+    page("onboarding") {
+        OnboardingScreen(
+            onComplete = {
+                // Navigate to the selected default tab and clear the backstack so user can't go back to onboarding
+                navController.navigate(defaultStartRoute) {
+                    popUpTo("onboarding") { inclusive = true }
+                }
+            },
+        )
+    }
+
+    page(UPDATE_ROUTE) {
+        UpdateScreen(onClose = { navController.popBackStack() })
+    }
+
+    page(TIMES_UP_ROUTE) {
+        TimesUpScreen(onClose = { navController.popBackStack() })
+    }
+
+    // Notifications Screen
+    page("notifications") {
+        NotificationScreen(
+            onBackClick = { navController.popBackStack() },
+            onNotificationClick = {},
+            onOpenSettings = {
+                navController.navigate("settings?target=${SettingsTarget(SettingsDestination.NOTIFICATIONS).encode()}")
+            },
+        )
+    }
+
+    page("library") {
+        val musicPlayerViewModel = sharedMusicPlayerViewModel()
+        val downloadsSourceName =
+            androidx.compose.ui.res.stringResource(
+                io.github.aedev.flow.R.string.library_downloads_label,
+            )
+        LibraryScreen(
+            // The video recap is gone with the video surfaces; the card has nothing to open.
+            onOpenRecap = {},
+            onNavigateToHistory = {
+                navController.navigate("history")
+            },
+            onNavigateToPlaylists = { kind ->
+                navController.navigate(if (kind == null) "playlists" else "playlists?kind=${kind.name}")
+            },
+            onNavigateToLikedVideos = {
+                navController.navigate("playlist/${PlaylistRepository.LIKED_VIDEOS_ID}")
+            },
+            onNavigateToLikedMusic = {
+                mediaNavigator.openMusicPlaylist(PlaylistRepository.LIKED_MUSIC_ID)
+            },
+            onNavigateToWatchLater = {
+                navController.navigate("playlist/${PlaylistRepository.WATCH_LATER_ID}")
+            },
+            onNavigateToSavedShorts = {},
+            onNavigateToDownloads = openDownloads,
+            onNavigateToLocalMedia = openLocalMedia,
+            onNavigateToNotes = {
+                navController.navigate("notes")
+            },
+            onManageData = {
+                navController.navigate("settings")
+            },
+            // Music only: the library opens songs, never videos.
+            onVideoClick = {},
+            onMusicClick = { track, queue, sourceName ->
+                musicPlayerViewModel.loadAndPlayTrack(track, queue, sourceName)
+                onMusicStarted()
+            },
+            onPlaylistClick = { playlistId ->
+                navController.navigate("playlist/$playlistId")
+            },
+            onMusicPlaylistClick = { playlistId ->
+                mediaNavigator.openMusicPlaylist(playlistId)
+            },
+            onDownloadedVideoClick = { _, _ -> },
+            onDownloadedMusicClick = { tracks, index ->
+                val musicTracks = tracks.map { it.track }
+                val selectedTrack = musicTracks[index]
+                musicPlayerViewModel.loadAndPlayTrack(selectedTrack, musicTracks, downloadsSourceName)
+                onMusicStarted()
+            },
+            onSavedShortClick = {},
+        )
+    }
+
+    page(EQUALIZER_ROUTE) {
+        CompositionLocalProvider(LocalNewSettings provides rememberNewSettings()) {
+            EqualizerScreen(onBack = { navController.popBackStack() })
+        }
+    }
+
+    page(
+        route = "settings?target={target}",
+        arguments =
+            listOf(
+                navArgument("target") {
+                    type = NavType.StringType
+                    nullable = true
+                    defaultValue = null
+                },
+            ),
+    ) { backStackEntry ->
+        SettingsHost(
+            start = SettingsTarget.decode(backStackEntry.arguments?.getString("target")),
+            onExit = { navController.popBackStack() },
+            onOpenDonations = { navController.navigate("donations") },
+            onOpenRecap = {},
+            onOpenUpdate = { navController.navigate(UPDATE_ROUTE) },
+        )
+    }
+
+    page("donations") {
+        io.github.aedev.flow.ui.screens.settings.about.DonationsScreen(
+            onNavigateBack = { navController.popBackStack() },
+        )
+    }
+
+    page("history") {
+        val musicPlayerViewModel = sharedMusicPlayerViewModel()
+        HistoryScreen(
+            // Music only: history plays a song as audio, never as a video.
+            onVideoClick = { track ->
+                musicPlayerViewModel.loadAndPlayTrack(track, listOf(track), "History")
+            },
+            onShortsQueue = {},
+            onMusicClick = { track, queue ->
+                musicPlayerViewModel.loadAndPlayTrack(track, queue, "History")
+                onMusicStarted()
+            },
+            onBackClick = { navController.popBackStack() },
+        )
+    }
+
+    // Playlists Screen
+    page(
+        route = "playlists?kind={kind}",
+        arguments =
+            listOf(
+                navArgument("kind") {
+                    type = NavType.StringType
+                    nullable = true
+                    defaultValue = null
+                },
+            ),
+    ) { backStackEntry ->
+        val fixedKind =
+            backStackEntry.arguments?.getString("kind")?.let { name ->
+                io.github.aedev.flow.ui.components.shared.MediaKind.entries
+                    .firstOrNull { it.name == name }
+            }
+        PlaylistsScreen(
+            fixedKind = fixedKind,
+            onBackClick = { navController.popBackStack() },
+            onVideoPlaylistClick = { playlist ->
+                navController.navigate("playlist/${playlist.id}")
+            },
+            onMusicPlaylistClick = { playlist ->
+                mediaNavigator.openMusicPlaylist(playlist.id)
+            },
+        )
+    }
+
+    // Playlist Detail Screen
+    page(
+        "playlist/{playlistId}",
+        arguments = listOf(navArgument("playlistId") { type = NavType.StringType }),
+    ) { _ ->
+        val musicPlayerViewModel = sharedMusicPlayerViewModel()
+        PlaylistDetailScreen(
+            onNavigateBack = { navController.popBackStack() },
+            onPlayPlaylist = { videos, index, shuffle, title, more ->
+                val start = videos[index]
+                // A YouTube Music playlist plays in the music player; a video playlist has nothing to play here.
+                if (start.isMusic) {
+                    val tracks = videos.filter { it.isMusic }.map { it.toMusicTrack() }
+                    musicPlayerViewModel.loadAndPlayTrack(start.toMusicTrack(), tracks, title)
+                    onMusicStarted()
+                }
+            },
+        )
+    }
+
+    downloadsRoutes(navController, mediaNavigator, onMusicStarted)
+
+    localMediaRoutes(navController, onMusicStarted)
+
+    musicRoutes(navController, mediaNavigator, currentRoute, defaultStartRoute, onMusicStarted)
+
+    linkPlaybackRoutes(
+        navController = navController,
+        defaultStartRoute = defaultStartRoute,
+        onMusicStarted = onMusicStarted,
+    )
+}

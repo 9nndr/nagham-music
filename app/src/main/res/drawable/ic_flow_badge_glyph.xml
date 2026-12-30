@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The "F" glyph of the Flow badge (same tight-crop viewport as
+     ic_flow_badge_shape) so the two layers can be tinted independently. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="36dp"
+    android:viewportWidth="20.08"
+    android:viewportHeight="15.22">
+    <group
+        android:translateX="-1.96"
+        android:translateY="-4.77">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M12 7L16.2 17H14.3L13.6 15.2H10.4L9.7 17H7.8ZM12 10.4L11 13.1H13Z" />
+    </group>
+</vector>

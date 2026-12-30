@@ -1,0 +1,93 @@
+package io.github.aedev.flow.ui
+
+import android.net.Uri
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
+import androidx.navigation.NavGraphBuilder
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.compose.composable
+import androidx.navigation.navArgument
+import io.github.aedev.flow.data.model.Video
+import io.github.aedev.flow.innertube.pages.isMix
+import io.github.aedev.flow.player.GlobalPlayerState
+import io.github.aedev.flow.ui.screens.music.sharedMusicPlayerViewModel
+import io.github.aedev.flow.ui.screens.playlists.LinkedPlaylistViewModel
+
+/** Routes a link from another app opens to start playback; each plays, then leaves at once. */
+internal fun NavGraphBuilder.linkPlaybackRoutes(
+    navController: NavHostController,
+    defaultStartRoute: String,
+    onMusicStarted: () -> Unit,
+) {
+    // A YouTube Music link: the song plays in the music player, and this route leaves at once.
+    composable(
+        route = MUSIC_PLAYER_ROUTE_PATTERN,
+        arguments =
+            listOf(
+                navArgument(MUSIC_PLAYER_ROUTE_ARG) { type = NavType.StringType },
+                navArgument(MUSIC_PLAYER_LIST_ARG) {
+                    type = NavType.StringType
+                    nullable = true
+                    defaultValue = null
+                },
+            ),
+    ) { backStackEntry ->
+        val musicPlayerViewModel = sharedMusicPlayerViewModel()
+        val links: LinkedPlaylistViewModel = hiltViewModel()
+        val videoId = backStackEntry.arguments?.getString(MUSIC_PLAYER_ROUTE_ARG).orEmpty()
+        val playlistId = backStackEntry.arguments?.getString(MUSIC_PLAYER_LIST_ARG)
+
+        LaunchedEffect(videoId, playlistId) {
+            val queue = playlistId?.takeUnless(::isMix)?.let { links.musicQueue(videoId, it) }
+            if (queue != null) {
+                musicPlayerViewModel.loadAndPlayTrack(queue.items[queue.startIndex], queue.items)
+            } else {
+                musicPlayerViewModel.playFromLink(videoId)
+            }
+            onMusicStarted()
+            withFrameNanos { }
+            navController.popTransientRouteOrNavigateStart(defaultStartRoute)
+        }
+    }
+
+}
+
+private const val LINKED_PLAYLIST_ARG = "playlistId"
+private const val LINKED_VIDEO_ARG = "videoId"
+internal const val PLAYER_ROUTE_PATTERN = "player/{videoId}"
+internal const val LINKED_PLAYLIST_ROUTE_PATTERN = "linkedPlaylist/{$LINKED_PLAYLIST_ARG}/{$LINKED_VIDEO_ARG}"
+
+internal fun linkedPlaylistRoute(
+    playlistId: String,
+    videoId: String,
+): String = "linkedPlaylist/${Uri.encode(playlistId)}/${Uri.encode(videoId)}"
+
+/** A video known only by the id a link carries; the player fills in the rest as it loads. */
+internal fun linkedVideo(videoId: String) =
+    Video(
+        id = videoId,
+        title = "",
+        channelName = "",
+        channelId = "",
+        thumbnailUrl = "",
+        duration = 0,
+        viewCount = 0L,
+        uploadDate = "",
+        description = "",
+        channelThumbnailUrl = "",
+    )
+
+/** Leaves a route that played at once: back where it came from, or the app's start screen. */
+internal fun NavHostController.popTransientRouteOrNavigateStart(defaultStartRoute: String) {
+    if (previousBackStackEntry != null) {
+        popBackStack()
+    } else {
+        navigate(defaultStartRoute) {
+            launchSingleTop = true
+        }
+    }
+}

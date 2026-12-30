@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#090B10</color>
+    <color name="flow_primary">#1DB984</color>
+    <color name="flow_primary_variant">#0F7E59</color>
+    <color name="flow_secondary">#F5B041</color>
+    <color name="flow_red">#1DB984</color>
+
+    <!-- App icon variant backgrounds -->
+    <color name="icon_bg_amoled">#000000</color>
+    <color name="icon_bg_monochrome">#FFFFFF</color>
+    <color name="icon_bg_ghost">#121212</color>
+    <color name="icon_bg_dynamic">#2D2D2D</color>
+    <color name="icon_bg_flow_light">#FFFFFF</color>
+    <color name="icon_bg_flow_play">#FFFFFF</color>
+    <color name="icon_bg_material_sky">#D7E3FF</color>
+    <color name="icon_bg_material_mint">#C7E8D4</color>
+    <color name="icon_bg_expressive_scallop">#FFDAD4</color>
+    <color name="icon_bg_expressive_segmented">#EB0000</color>
+    <color name="icon_bg_expressive_play">#2B1613</color>
+    <color name="icon_bg_expressive_sky">#D7E3FF</color>
+    <color name="icon_bg_expressive_mint">#C7E8D4</color>
+    <color name="icon_bg_expressive_cookie">#000000</color>
+    <color name="icon_bg_expressive_oval">#EB0000</color>
+    <color name="icon_bg_expressive_pill">#FFF8F6</color>
+    <color name="splash_background">#FFFFFF</color>
+    <color name="splash_background_light">#FFFFFF</color>
+    <color name="splash_background_dark">#090B10</color>
+    <color name="splash_background_black">#000000</color>
+</resources>
+
