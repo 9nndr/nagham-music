@@ -25,8 +25,8 @@ import io.github.aedev.flow.ui.components.musicplayer.lyrics.rememberLyricsCover
 import io.github.aedev.flow.ui.components.musicplayer.mini.coverPolygon
 import io.github.aedev.flow.ui.components.musicplayer.mini.rememberTrackCoverShapes
 
-private const val COVER_SCRIM_ALPHA = 0.4f
-private const val SHAPE_ALPHA = 0.5f
+private const val COVER_SCRIM_ALPHA = 0.52f
+private const val SHAPE_ALPHA = 0.42f
 private const val OWN_SHAPE_SCALE = 1.15f
 private const val PARTNER_SHAPE_SCALE = 0.8f
 

@@ -58,11 +58,11 @@ data class PalettePair(
 }
 
 internal val AmoledBackground = Color(0xFF000000)
-internal val AmoledSurface = Color(0xFF080808)
-internal val AmoledSurfaceContainerLow = Color(0xFF050505)
-internal val AmoledSurfaceContainer = Color(0xFF0C0C0C)
-internal val AmoledSurfaceContainerHigh = Color(0xFF141414)
-internal val AmoledSurfaceContainerHighest = Color(0xFF1C1C1C)
+internal val AmoledSurface = Color(0xFF090B10)
+internal val AmoledSurfaceContainerLow = Color(0xFF05060A)
+internal val AmoledSurfaceContainer = Color(0xFF0F131C)
+internal val AmoledSurfaceContainerHigh = Color(0xFF171C28)
+internal val AmoledSurfaceContainerHighest = Color(0xFF212838)
 
 /**
  * Flow Desktop's `expandPalette`: the container ladder blends the text colour into the surface, so

@@ -45,12 +45,12 @@ import kotlin.math.roundToInt
 
 private const val CURVE_POINTS = 128
 private const val NARROW_RANGE_DB = 12.0
-private const val AREA_ALPHA = 0.16f
+private const val AREA_ALPHA = 0.24f
 private val GRID_FREQUENCIES = listOf(100.0, 1_000.0, 10_000.0)
 private val InnerPadding = 12.dp
 private val PointRadius = 12.dp
 private val PointTouchRadius = 24.dp
-private val CurveWidth = 2.5.dp
+private val CurveWidth = 3.dp
 private val PointStroke = 2.dp
 private val DashOn = 4.dp
 private val DashOff = 4.dp

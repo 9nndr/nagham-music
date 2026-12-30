@@ -38,7 +38,7 @@ import io.github.aedev.flow.R
 import io.github.aedev.flow.ui.components.shared.SkipDirection
 import kotlinx.coroutines.launch
 
-internal val PlayerArtworkCornerRadius = 12.dp
+internal val PlayerArtworkCornerRadius = 20.dp
 
 @Composable
 private fun rememberArtworkRequest(thumbnailUrl: String?): ImageRequest {
@@ -87,7 +87,7 @@ fun PlayerArtwork(
         modifier =
             modifier
                 .clip(RoundedCornerShape(PlayerArtworkCornerRadius))
-                .then(if (invisibleSlot) Modifier else Modifier.background(Color.Black)),
+                .then(if (invisibleSlot) Modifier else Modifier.background(io.github.aedev.flow.ui.theme.NaghamDesignTokens.CanvasDark)),
     ) {
         val widthPx = with(density) { maxWidth.toPx() }
 

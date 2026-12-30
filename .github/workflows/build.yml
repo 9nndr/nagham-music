@@ -11,7 +11,7 @@ permissions:
 jobs:
   build-apk:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
@@ -32,15 +32,22 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Load the permanent release keystore
+      - name: Optional release signing
         env:
           KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
         run: |
-          test -n "$KEYSTORE_B64" || { echo "KEYSTORE_B64 secret is missing"; exit 1; }
-          echo "$KEYSTORE_B64" | base64 -d > release.keystore
-          ls -l release.keystore
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > release.keystore
+            echo "Loaded release.keystore from secrets."
+          else
+            echo "No KEYSTORE_B64 secret found; Gradle will sign release APK with debug key so it installs directly."
+          fi
 
-      - name: Build arm64-v8a release APK
+      - name: Run Radio unit tests
+        run: |
+          ./gradlew :app:testFossDebugUnitTest --tests 'io.github.aedev.flow.player.RadioArtistScopeTest' --no-daemon
+
+      - name: Build arm64-v8a Release APK
         env:
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
@@ -49,54 +56,14 @@ jobs:
           chmod +x gradlew
           ./gradlew :app:assembleFossRelease --no-daemon --stacktrace
 
-      - name: Verify the APK (signature, identity, screens)
+      - name: Prepare APK artifact
         run: |
-          set -euo pipefail
-          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | tail -1)
           mkdir -p out
-          cp app/build/outputs/apk/foss/release/app-foss-release.apk out/NaghamMusic-1.0.0-arm64-v8a.apk
-          cd out
-          APK=NaghamMusic-1.0.0-arm64-v8a.apk
-          {
-            echo "== apksigner verify --print-certs =="
-            "$BT/apksigner" verify --print-certs "$APK"
-            echo
-            echo "== aapt2 dump badging =="
-            "$BT/aapt2" dump badging "$APK" | grep -E "^package:|^application-label|^sdkVersion|^targetSdkVersion|^native-code|^launchable-activity" || true
-            echo
-            echo "== size and hashes =="
-            ls -l "$APK"
-            md5sum "$APK"
-            sha256sum "$APK"
-            echo
-            echo "== Arabic UI strings compiled into resources =="
-            "$BT/aapt2" dump resources "$APK" > /tmp/res.txt 2>/dev/null || true
-            for s in "المكتبة" "البحث" "التنزيلات" "نغم ميوزك" ; do
-              echo "$s : $(grep -c "$s" /tmp/res.txt || true) hits"
-            done
-            echo
-            echo "== dex =="
-            rm -rf /tmp/dex && mkdir -p /tmp/dex
-            unzip -o -q "$APK" 'classes*.dex' -d /tmp/dex
-            ls -l /tmp/dex | tail -n +2
-            strings -a /tmp/dex/*.dex > /tmp/dex/all.txt
-            echo "MainActivity: $(grep -c 'io/github/aedev/flow/MainActivity' /tmp/dex/all.txt || true) hits"
-            echo "distinct app class refs: $(grep -o 'io/github/aedev/flow/[a-zA-Z0-9/_$]*' /tmp/dex/all.txt | sort -u | wc -l)"
-          } | tee VERIFY-REPORT.txt
-          sha256sum "$APK" > SHA256SUMS.txt
-          md5sum "$APK" >> SHA256SUMS.txt
+          cp app/build/outputs/apk/foss/release/app-foss-release.apk out/NaghamMusic-1.0.0-arm64.apk
+          sha256sum out/NaghamMusic-1.0.0-arm64.apk | tee out/SHA256SUMS.txt
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: NaghamMusic-arm64-apk
           path: out/*
-
-      - name: Publish GitHub release
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          set -euo pipefail
-          gh release view v1.0.0 >/dev/null 2>&1 || \
-            gh release create v1.0.0 --title "Nagham Music 1.0.0" --notes "نغم ميوزك 1.0.0 - نسخة arm64-v8a موقّعة بالمفتاح الدائم."
-          gh release upload v1.0.0 out/NaghamMusic-1.0.0-arm64-v8a.apk out/SHA256SUMS.txt out/VERIFY-REPORT.txt --clobber

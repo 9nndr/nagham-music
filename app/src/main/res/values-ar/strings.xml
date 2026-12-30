@@ -132,10 +132,10 @@
     <string name="clear_all_notifications">مسح كل الإشعارات</string>
     <string name="delete">حذف</string>
     <string name="settings_title">الإعدادات</string>
-    <string name="settings_flow_engine_header">محرك نغم ميوزك</string>
+    <string name="settings_flow_engine_header">محرك Music Lite</string>
     <string name="settings_header_about">عن</string>
     <string name="settings_header_notifications">الإشعارات</string>
-    <string name="settings_item_notifications_subtitle">تحكم في الإشعارات التي يرسلها نغم ميوزك</string>
+    <string name="settings_item_notifications_subtitle">تحكم في الإشعارات التي يرسلها Music Lite</string>
     <string name="notif_settings_title">تفضيلات الإشعارات</string>
     <string name="notif_type_new_videos">فديوهات جديدة</string>
     <string name="notif_type_new_videos_subtitle">التنبيه عندما يصدر فنان تتابعه شيئًا جديدًا</string>
@@ -144,7 +144,7 @@
     <string name="notif_type_reminders">تذكيرات وقت استخدام الشاشة</string>
     <string name="notif_type_reminders_subtitle">تذكيرات بمواعيد النوم و الإستراحة من إدارة الوقت</string>
     <string name="notif_type_updates">تحديثات التطبيق</string>
-    <string name="notif_type_updates_subtitle">نبهني عندما يتوفر تحديث جديد لـ نغم ميوزك</string>
+    <string name="notif_type_updates_subtitle">نبهني عندما يتوفر تحديث جديد لـ Music Lite</string>
     <string name="notif_type_general">الإشعارات العامة</string>
     <string name="notif_type_general_subtitle">تنبيهات وإعلانات متنوعة من التطبيق</string>
     <string name="notif_system_settings">إعدادات إشعارات النظام</string>
@@ -152,7 +152,7 @@
     <string name="notif_check_interval">الفاصل الزمني لفحص الموسيقى الجديدة</string>
     <string name="notif_check_interval_subtitle_template">التحقق كل %s</string>
     <string name="notif_check_interval_dialog_title">التحقق من الفاصل الزمني</string>
-    <string name="notif_check_interval_dialog_body">مدى تكرار تحقّق نغم ميوزك من الموسيقى الجديدة</string>
+    <string name="notif_check_interval_dialog_body">مدى تكرار تحقّق Music Lite من الموسيقى الجديدة</string>
     <string name="notif_interval_15m">15 دقيقة</string>
     <string name="notif_interval_30m">30 دقيقة</string>
     <string name="notif_interval_1h">1 ساعة</string>
@@ -163,9 +163,9 @@
     <string name="notif_interval_24h">24 ساعة</string>
     <string name="settings_item_theme">النمط</string>
     <string name="settings_item_buffer_subtitle">ضبط سلوك التخزين المؤقت للتشغيل</string>
-    <string name="settings_item_about_flow">عن نغم ميوزك</string>
+    <string name="settings_item_about_flow">عن Music Lite</string>
     <string name="settings_item_support">الدعم و التبرعات</string>
-    <string name="settings_item_support_subtitle">ساهم في دعم تطوير نغم ميوزك</string>
+    <string name="settings_item_support_subtitle">ساهم في دعم تطوير Music Lite</string>
     <string name="settings_region_dialog_title">إختر البلد</string>
     <string name="settings_export_success">تم تصدير البيانات بنجاح</string>
     <string name="settings_export_failed">فشل التصدير: %1$s</string>
@@ -191,8 +191,8 @@
     <string name="player_appearance_gestures_header">الإيماءات</string>
     <string name="theme_name_cream_paper">ورق كريمي</string>
     <string name="theme_desc_cream_paper">درجات ورقية دافئة لقراءة مريحة خلال النهار.</string>
-    <string name="theme_name_classic_dark">الإعداد الافتراضي لـ نغم ميوزك</string>
-    <string name="theme_desc_classic_dark">نسق نغم ميوزك الأصلي مع لمسات حمراء مستوحاة من يوتيوب.</string>
+    <string name="theme_name_classic_dark">الإعداد الافتراضي لـ Music Lite</string>
+    <string name="theme_desc_classic_dark">نسق Music Lite الأصلي مع لمسات حمراء مستوحاة من يوتيوب.</string>
     <string name="theme_name_true_black">أسود نقي</string>
     <string name="theme_name_deep_ocean">محيط عميق</string>
     <string name="theme_desc_deep_ocean">درجات زرقاء هادئة مستوحاة من أعماق المياه.</string>
@@ -332,7 +332,7 @@
     <string name="currently_blocked">محظور حاليا</string>
     <string name="desc_remove_topic">إزالة %1$s</string>
     <string name="desc_unblock_topic">إلغاء حظر %1$s</string>
-    <string name="stats_disclaimer">استنادًا إلى سجل الاستماع في نغم ميوزك.</string>
+    <string name="stats_disclaimer">استنادًا إلى سجل الاستماع في Music Lite.</string>
     <string name="tools_to_manage_time">أدوات لإدارة وقتك</string>
     <string name="bedtime_notification_note">سيتم إرسال إشعار عندما يحين وقت النوم.</string>
     <string name="reminder_frequency">عدد مرات التذكير</string>
@@ -367,10 +367,10 @@
     <string name="period_three_months">3 أشهر</string>
     <string name="period_six_months">6 أشهر</string>
     <string name="period_one_year">1 سنة</string>
-    <string name="import_flow_backup_success">تم استيراد النسخة الاحتياطية من نغم ميوزك بنجاح</string>
-    <string name="import_flow_backup_failed_template">فشل استيراد نسخة نغم ميوزك الاحتياطية: %1$s</string>
-    <string name="import_flow_backup_item_title">استيراد نسخة احتياطية من نغم ميوزك</string>
-    <string name="import_flow_backup_desc">استرد سجلك، إعداداتك و إشتراكاتك من ملف النسخ الاحتياطي لـ نغم ميوزك.</string>
+    <string name="import_flow_backup_success">تم استيراد النسخة الاحتياطية من Music Lite بنجاح</string>
+    <string name="import_flow_backup_failed_template">فشل استيراد نسخة Music Lite الاحتياطية: %1$s</string>
+    <string name="import_flow_backup_item_title">استيراد نسخة احتياطية من Music Lite</string>
+    <string name="import_flow_backup_desc">استرد سجلك، إعداداتك و إشتراكاتك من ملف النسخ الاحتياطي لـ Music Lite.</string>
     <string name="import_from_newpipe">استرداد من NewPipe</string>
     <string name="import_from_newpipe_desc">إسترداد الإشتراكات من ملف استرداد NewPipe بصيغة (JSON).</string>
     <string name="import_from_libretube">استيراد من LibreTube</string>
@@ -395,9 +395,9 @@
     <string name="concurrent_threads_title">عدد الاتصالات لكل ملف</string>
     <string name="performance_optimization_note">زيادة العدد في الوقت نفسه قد تسرّع التنزيل، لكنها تستهلك بطارية أكثر وتزيد الحرارة.</string>
     <string name="location_dialog_subtitle">اختر مكان حفظ الملفات التي تم تنزيلها على جهازك.</string>
-    <string name="location_downloads_label">Downloads / Nagham</string>
+    <string name="location_downloads_label">Downloads / Music Lite</string>
     <string name="location_internal_app_label">التخزين الداخلي للتطبيق</string>
-    <string name="location_internal_app_desc">خاص بـ نغم ميوزك. يُحذف عند إلغاء تثبيت التطبيق.</string>
+    <string name="location_internal_app_desc">خاص بـ Music Lite. يُحذف عند إلغاء تثبيت التطبيق.</string>
     <string name="location_custom_saf_label">تصفح…</string>
     <string name="location_custom_saf_desc">اختر أي مجلد باستخدام أداة اختيار الملفات في النظام</string>
     <string name="location_custom_manual_label">أدخل المسار يدويًا</string>
@@ -406,8 +406,8 @@
     <string name="location_manual_hint">/storage/emulated/0/…</string>
     <string name="location_manual_confirm">حفظ</string>
     <string name="support_donations_title">الدعم والتبرعات</string>
-    <string name="support_flow_dev_title">إدعم تطوير نغم ميوزك</string>
-    <string name="support_flow_dev_desc">إذا كان نغم ميوزك مفيدًا لك، يمكنك دعمه عبر Open Collective, Patreon أو بالعملات الرقمية أدناه. شكرًا لك!</string>
+    <string name="support_flow_dev_title">إدعم تطوير Music Lite</string>
+    <string name="support_flow_dev_desc">إذا كان Music Lite مفيدًا لك، يمكنك دعمه عبر Open Collective, Patreon أو بالعملات الرقمية أدناه. شكرًا لك!</string>
     <string name="thank_you_support_message">شكراً لدعمكم! ❤️</string>
     <string name="address_copied_toast">تم نسخ العنوان إلى الحافظة</string>
     <string name="donation_address_clip_label">عنوان التبرع</string>
@@ -417,7 +417,7 @@
     <string name="newpipe_extractor_title">NewPipe مستخرج</string>
     <string name="about_license">رخصة</string>
     <string name="about_changelog">سجل التغييرات</string>
-    <string name="whats_new_in_flow">ما الجديد في نغم ميوزك</string>
+    <string name="whats_new_in_flow">ما الجديد في Music Lite</string>
     <string name="about_device_info">معلومات الجهاز</string>
     <string name="loading_ellipsis">تحميل…</string>
     <string name="no_changelog_found_message">لا يوجد سجل للتغييرات.</string>
@@ -543,13 +543,13 @@
     <string name="check_for_updates">التحقق من وجود تحديثات</string>
     <string name="check_for_updates_subtitle">انقر للتحقق من أحدث إصدار</string>
     <string name="checking_for_updates">جارٍ التحقق من وجود تحديثات…</string>
-    <string name="flow_is_up_to_date">نغم ميوزك محدث لأخر إصدار!</string>
+    <string name="flow_is_up_to_date">Music Lite محدث لأخر إصدار!</string>
     <string name="update_check_failed">تعذر التحقق من وجود تحديثات. يرجى التحقق من اتصالك بالإنترنت.</string>
     <string name="export_engine_data">تصدير ملف تعريف المحرك</string>
     <string name="export_engine_data_subtitle">قم بعمل نسخة احتياطية من بيانات شخصية الذكاء الاصطناعي وبيانات التعلم الخاصة بك</string>
     <string name="export_engine_success">تم تصدير ملف تعريف المحرك بنجاح</string>
     <string name="export_engine_failed">فشل تصدير ملف تعريف المحرك</string>
-    <string name="import_engine_data">استيراد بيانات محرك نغم ميوزك</string>
+    <string name="import_engine_data">استيراد بيانات محرك Music Lite</string>
     <string name="import_engine_data_desc">استعد ملف تعريف شخصيتك المدعوم بالذكاء الاصطناعي من ملف احتياطي</string>
     <string name="import_engine_success">تمت استعادة ملف تعريف المحرك بنجاح</string>
     <string name="import_engine_failed">فشل استيراد ملف تعريف المحرك</string>
@@ -616,7 +616,6 @@
     <string name="merge_playlist_dialog_title">أضف جميع الأغاني إلى…</string>
     <string name="merge_playlist_no_playlists">لا توجد قوائم تشغيل حتى الآن. أنشئ واحدة أولاً!</string>
     <string name="app_name">نغم ميوزك</string>
-    <string name="app_launcher_name">نغم ميوزك</string>
     <string name="clear">مسح</string>
     <string name="share_song">مشاركة الأغنية</string>
     <string name="share_message_template">تحقق من تلك الأغنية: %1$s من %2$s\nhttps://music.youtube.com/watch?v=%3$s</string>
@@ -667,7 +666,7 @@
     <string name="peace_and_quiet">سلام و هدوء</string>
     <string name="notifications_empty_body">لقد وصلت للنهاية! ستظهر التحديثات الجديدة من اشتراكاتك هنا.</string>
     <string name="notif_system_settings_subtitle">افتح إعدادات أندرويد لإدارة أذونات كل قناة على حدة</string>
-    <string name="icon_name_flow_red">أحمر نغم ميوزك</string>
+    <string name="icon_name_flow_red">أحمر Music Lite</string>
     <string name="icon_name_dynamic">ألوان ديناميكية</string>
     <string name="lyrics_provider_title">مُقدّم كلمات الأغاني</string>
     <string name="lyrics_provider_subtitle">اختر مصدرك المفضل لكلمات الأغاني</string>
@@ -766,7 +765,7 @@
     <string name="deep_flow_duration_12h">12 ساعة</string>
     <string name="deep_flow_duration_24h">24 ساعة</string>
     <string name="appearance_customizer_format_hint">تنسيق Hex: #RRGGBB أو #AARRGGBB</string>
-    <string name="deep_flow_mode_title">وضع تعلم نغم ميوزك العميق</string>
+    <string name="deep_flow_mode_title">وضع تعلم Music Lite العميق</string>
     <string name="group_all">الكل</string>
     <string name="manage_groups">إدارة المجموعات</string>
     <string name="new_group">مجموعة جديدة</string>
@@ -781,21 +780,21 @@
     <string name="channel_search_no_results">لم يتم العثور على نتائج لـ %1$s</string>
     <string name="channel_search_close">إلغاء البحث</string>
     <string name="deep_flow_duration_never">أبداً</string>
-    <string name="deep_flow_active_until_disabled">يبقي تعلم نغم ميوزك العميق مفعل حتي تقوم بتعطيله</string>
+    <string name="deep_flow_active_until_disabled">يبقي تعلم Music Lite العميق مفعل حتي تقوم بتعطيله</string>
     <string name="copy_video_link">انسخ رابط الفيديو</string>
-    <string name="deep_flow_enabled_message">تعلم نغم ميوزك العميق مفعل</string>
+    <string name="deep_flow_enabled_message">تعلم Music Lite العميق مفعل</string>
     <string name="export_newpipe_subs_failed">فشل تصدير إشتراكات NewPipe</string>
-    <string name="deep_flow_disabled_message">تعلم نغم ميوزك العميق معطل</string>
+    <string name="deep_flow_disabled_message">تعلم Music Lite العميق معطل</string>
     <string name="export_newpipe_subs_desc">ملف JSON من NewPipe. في NewPipe، استخدم «الاستيراد من تصدير سابق».</string>
     <string name="export_newpipe_subs_success">تم تصدير إشتراكات NewPipe بنجاح</string>
-    <string name="deep_flow_expired_message">إنتهي مؤقت تعلم نغم ميوزك العميق</string>
+    <string name="deep_flow_expired_message">إنتهي مؤقت تعلم Music Lite العميق</string>
     <string name="export_newpipe_subs_title">تصدير الإشتراكات (بتنسيق NewPipe)</string>
     <string name="load_more_replies">تحميل المزيد من الردود</string>
     <string name="settings_item_app_language">لغة التطبيق</string>
     <string name="settings_item_app_language_subtitle">استخدم لغة جهازك أو اختر لغة يدويًا</string>
     <string name="settings_language_dialog_title">إختر لغة التطبيق</string>
     <string name="settings_language_system_default">‌الإفتراضي للنظام</string>
-    <string name="support_flow_patreon">إدعم نغم ميوزك على Patreon</string>
+    <string name="support_flow_patreon">إدعم Music Lite على Patreon</string>
     <string name="resume">إستأنف</string>
     <string name="import_newpipe_playlists">استيراد قوائم تشغيل NewPipe</string>
     <string name="import_newpipe_playlists_desc">إستورد قوائم التشغيل المحلية الخاصة بك في NewPipe من ملف ZIP إحتياطي.</string>
@@ -824,7 +823,7 @@
     <string name="download_all">تحميل الكل</string>
     <string name="title_copied">تم نسخ العنوان إلى الحافظة</string>
     <string name="notif_master_toggle">تمكين الإشعارات</string>
-    <string name="notif_master_toggle_subtitle">السماح لـ نغم ميوزك بالبحث عن موسيقى جديدة</string>
+    <string name="notif_master_toggle_subtitle">السماح لـ Music Lite بالبحث عن موسيقى جديدة</string>
     <string name="notif_check_interval_disabled">تم تعطيل التحقق من الإشعارات في الخلفية</string>
     <string name="player_settings_rytd_title">إرجاع زر عدم الإعجاب</string>
     <string name="player_settings_rytd_subtitle">إظهار عدد عدم الإعجاب من Return YouTube Dislike</string>
@@ -840,7 +839,7 @@
     <string name="player_settings_overlay_lock_mode_subtitle">أظهر زر قفل المشغل لمنع اللمسات الغير مقصودة</string>
     <string name="appearance_system_light_theme">الوضع الفاتح</string>
     <string name="appearance_system_dark_theme">الوضع الداكن</string>
-    <string name="icon_name_flow_light">فاتح نغم ميوزك</string>
+    <string name="icon_name_flow_light">فاتح Music Lite</string>
     <string name="icon_name_material_sky">سماوي Material</string>
     <string name="icon_name_material_mint">نعناع Material</string>
     <string name="theme_name_material_you">الألوان الديناميكية</string>
@@ -920,7 +919,7 @@
     <string name="player_appearance_volume_boost_title">السماح بتعزيز الصوت</string>
     <string name="player_appearance_volume_boost_subtitle">السماح برفع مستوى الصوت بالتمرير فوق الحد الأقصى للنظام</string>
     <string name="export_watch_history_title">سجل المشاهدات</string>
-    <string name="export_watch_history_desc">تصدير كملف JSON لسجل فيديوهات YouTube (يتم استيراده إلى LibreTube و نغم ميوزك)</string>
+    <string name="export_watch_history_desc">تصدير كملف JSON لسجل فيديوهات YouTube (يتم استيراده إلى LibreTube و Music Lite)</string>
     <string name="history_export_failed">فشل تصدير سجل المشاهدة</string>
     <string name="history_delete_shorts">حذف Shorts من السجل</string>
     <string name="history_delete_shorts_title">هل تريد حذف الshorts؟</string>
@@ -937,15 +936,15 @@
     <string name="player_appearance_long_press_speed_title">سرعة الضغط المطول علي المشغل</string>
     <string name="player_appearance_long_press_speed_disabled">معطلة</string>
     <string name="player_settings_video_codec_dialog_title">برنامج ترميز الصوت الافتراضي</string>
-    <string name="player_settings_video_codec_dialog_body">برنامج الترميز الذي يختاره نغم ميوزك أولًا. يمكنك أيضًا اختيار أي برنامج ترميز من قائمة الجودة. يعمل H.264 بسلاسة أكبر على معظم الأجهزة. يستهلك AV1 وVP9 بيانات أقل، لكنهما يحتاجان إلى طاقة أكبر.</string>
+    <string name="player_settings_video_codec_dialog_body">برنامج الترميز الذي يختاره Music Lite أولًا. يمكنك أيضًا اختيار أي برنامج ترميز من قائمة الجودة. يعمل H.264 بسلاسة أكبر على معظم الأجهزة. يستهلك AV1 وVP9 بيانات أقل، لكنهما يحتاجان إلى طاقة أكبر.</string>
     <string name="player_settings_video_codec_auto_desc">دع التطبيق يختار (يُفضِل H.264)</string>
     <string name="subscriptions_last_refreshed_time_only_template">آخر تحديث %1$s</string>
     <string name="live_chat">الدردشة المباشرة</string>
     <string name="live_chat_connecting">جارٍ الاتصال بالدردشة المباشرة…</string>
     <string name="live_chat_empty">في إنتظار الرسائل…</string>
     <string name="live_chat_jump_to_latest">إنتقل إلى أحدث رسالة دردشة</string>
-    <string name="donation_prompt_title">هل تستمتع بـ نغم ميوزك؟</string>
-    <string name="donation_prompt_message">نغم ميوزك مجاني ومفتوح المصدر وخالٍ من الإعلانات. إذا كان نغم ميوزك يستحق مكانًا على هاتفك، فإن القليل من الدعم يساعد على استمراره.</string>
+    <string name="donation_prompt_title">هل تستمتع بـ Music Lite؟</string>
+    <string name="donation_prompt_message">Music Lite مجاني ومفتوح المصدر وخالٍ من الإعلانات. إذا كان Music Lite يستحق مكانًا على هاتفك، فإن القليل من الدعم يساعد على استمراره.</string>
     <string name="donation_prompt_support">إدعم التطوير</string>
     <string name="donation_prompt_later">رُبما لاحقاً</string>
     <string name="donation_prompt_never">لا تظهر مجدداً</string>
@@ -955,7 +954,7 @@
     <string name="local_media_empty_title">لا يوجد %1$s</string>
     <string name="local_media_empty_body">ستظهر هنا الموسيقى المخزنة على هذا الجهاز.</string>
     <string name="local_media_permission_title">الإذن مطلوب</string>
-    <string name="local_media_permission_body">اسمح بالوصول إلى الوسائط حتى يتمكن نغم ميوزك من العثور على الموسيقى المحلية وتشغيلها.</string>
+    <string name="local_media_permission_body">اسمح بالوصول إلى الوسائط حتى يتمكن Music Lite من العثور على الموسيقى المحلية وتشغيلها.</string>
     <string name="local_media_grant">منح الوصول</string>
     <string name="history_tab_local_videos">الفيديوهات المحلية</string>
     <string name="history_tab_local_music">الموسيقي المحلية</string>
@@ -982,7 +981,7 @@
     <string name="no_match_found">لم يتم العثور على تطابق</string>
     <string name="recognition_error">فشل التعرف</string>
     <string name="try_again">إعادة المحاولة</string>
-    <string name="search_in_flow">ابحث في نغم ميوزك</string>
+    <string name="search_in_flow">ابحث في Music Lite</string>
     <string name="player_appearance_controls_while_loading_title">التحكم أثناء تحميل الفيديو</string>
     <string name="recognition_search_history">بحث في الموسيقي التي تم التعرف عليها</string>
     <string name="recognition_history_empty">الموسيقى التي تم التعرف عليها ستظهر هنا</string>
@@ -1013,7 +1012,7 @@
     <string name="onboarding_channels_no_results">لم يتم العثور على قنوات لـ \"%1$s\"</string>
     <string name="persona_initiate_description">‏بدأت للتو. لا يزال ملفك الشخصي قيد الإنشاء.</string>
     <string name="persona_audiophile_title">‎عُشاق الصوت</string>
-    <string name="persona_audiophile_description">‎تستخدم تطبيق نغم ميوزك في الغالب للموسيقى. فالأجواء هي كل شيء.</string>
+    <string name="persona_audiophile_description">‎تستخدم تطبيق Music Lite في الغالب للموسيقى. فالأجواء هي كل شيء.</string>
     <string name="persona_binger_title">المُدمن</string>
     <string name="persona_binger_description">بمجرد أن تبدأ، لا يمكنك التوقف. موجات هائلة من المحتوى.</string>
     <string name="persona_scholar_title">الباحث</string>
@@ -1068,7 +1067,7 @@
     <string name="copy_logs">نسخ السجلات</string>
     <string name="logs_copied">تم نسخ السجلات</string>
     <string name="logs_copy_failed">تعذر نسخ السجلات</string>
-    <string name="channel_error_log_clip_label">سجل أخطاء قناة نغم ميوزك</string>
+    <string name="channel_error_log_clip_label">سجل أخطاء قناة Music Lite</string>
     <string name="channel_search_failed">تعذر البحث في هذه القناة</string>
     <string name="add_comment_placeholder">كتابة تعليق…</string>
     <string name="audio_track_number_template">%1$s %2$d</string>
@@ -1219,19 +1218,19 @@
     <string name="discord_presence_account">حساب Discord</string>
     <string name="discord_presence_privacy_section">الخصوصية ومخاطر الحساب</string>
     <string name="discord_presence_privacy_title">الخصوصية</string>
-    <string name="discord_presence_privacy_body">يشارك نغم ميوزك العنوان واسم المنشئ والصورة ومدة التقدم لما تشغّله. يكون معطّلًا افتراضيًا. يتم تشفير رمز Discord الخاص بك ولا يتم تسجيله مطلقًا.</string>
+    <string name="discord_presence_privacy_body">يشارك Music Lite العنوان واسم المنشئ والصورة ومدة التقدم لما تشغّله. يكون معطّلًا افتراضيًا. يتم تشفير رمز Discord الخاص بك ولا يتم تسجيله مطلقًا.</string>
     <string name="discord_presence_gateway_warning">يستخدم هذا تسجيل الدخول عبر رمز Discord الخاص بك بدلًا من تسجيل الدخول الرسمي. هذا يخالف شروط خدمة Discord وقد يؤدي إلى تقييد حسابك أو حظره.</string>
     <string name="discord_presence_risk_dialog_title">هل تقبل مخاطر استخدام حساب Discord؟</string>
     <string name="about_creator_name">A-EDev</string>
     <string name="about_website_address">flow-tube.org</string>
     <string name="about_reddit">Reddit</string>
-    <string name="about_reddit_subtitle">نغم ميوزك</string>
+    <string name="about_reddit_subtitle">Music Lite</string>
     <string name="about_license_name">GNU GPL v3</string>
-    <string name="discord_presence_risk_dialog_body">عند الاتصال، تمنح نغم ميوزك رمز Discord الخاص بك. يبقى مشفّرًا على هذا الجهاز ولا يُرسل إلا إلى Discord. تخالف هذه الطريقة شروط خدمة Discord، لذا قد يتم تقييد حسابك أو حظره.</string>
+    <string name="discord_presence_risk_dialog_body">عند الاتصال، تمنح Music Lite رمز Discord الخاص بك. يبقى مشفّرًا على هذا الجهاز ولا يُرسل إلا إلى Discord. تخالف هذه الطريقة شروط خدمة Discord، لذا قد يتم تقييد حسابك أو حظره.</string>
     <string name="discord_presence_risk_accept">أنا أفهم، اتصل</string>
     <string name="discord_error_not_initialized">لم يتم تهيئة ميزة \"الحضور الغني\" في ديسكورد.</string>
     <string name="discord_error_enable_before_connect">‏قم بتفعيل خاصية \"الحضور الغني\" في ديسكورد قبل ربط الحساب.</string>
-    <string name="discord_error_open_flow">افتح تطبيق نغم ميوزك قبل الاتصال بـ Discord.</string>
+    <string name="discord_error_open_flow">افتح تطبيق Music Lite قبل الاتصال بـ Discord.</string>
     <string name="discord_error_connection_in_progress">‎تم بالفعل إنشاء اتصال عبر ديسكورد.</string>
     <string name="discord_error_login_timeout">انتهت مهلة تسجيل الدخول إلى Discord.</string>
     <string name="discord_error_login_cancelled">تم إلغاء اتصال Discord.</string>
@@ -1245,7 +1244,7 @@
     <string name="discord_error_heartbeat_unacknowledged">لم يتم تأكيد Discord Gateway heartbeat.</string>
     <string name="discord_error_heartbeat_failed">فشل Discord Gateway heartbeat.</string>
     <string name="discord_account_fallback">مستخدم Discord</string>
-    <string name="discord_presence_playing_fallback">يلعب علي نغم ميوزك</string>
+    <string name="discord_presence_playing_fallback">يلعب علي Music Lite</string>
     <string name="discord_presence_by_creator">بواسطة %1$s</string>
     <string name="settings_item_interface_mode">وضع الواجهة</string>
     <string name="settings_item_interface_mode_subtitle">‎اختر تخطيط الهاتف، التلفاز أو تلقائياً</string>
@@ -1266,7 +1265,7 @@
     </plurals>
     <string name="tv_player_queue">‪قائمة الانتظار</string>
     <string name="tv_remote_guide_title">‪دليل جهاز التحكم عن بعد و لوحة المفاتيح</string>
-    <string name="tv_remote_guide_subtitle">دليل سريع للتنقل في تطبيق نغم ميوزك من الأريكة</string>
+    <string name="tv_remote_guide_subtitle">دليل سريع للتنقل في تطبيق Music Lite من الأريكة</string>
     <string name="tv_guide_navigation_title">التنقل</string>
     <string name="tv_guide_search_title">بحث و تصفح</string>
     <string name="tv_guide_playback_title">التشغيل</string>
@@ -1299,7 +1298,7 @@
     <string name="comment_edited">تم تعديله</string>
     <string name="comment_time_edited_template">%1$s (%2$s)</string>
     <string name="notif_background_restricted_title">تخضع عمليات التحقق من الخلفية لقيود</string>
-    <string name="notif_background_restricted_subtitle">يمنع أندرويد التحقق عند إغلاق نغم ميوزك. اضغط للسماح للتطبيق بالعمل في الخلفية.</string>
+    <string name="notif_background_restricted_subtitle">يمنع أندرويد التحقق عند إغلاق Music Lite. اضغط للسماح للتطبيق بالعمل في الخلفية.</string>
     <string name="audio_track_original">أصلي</string>
     <string name="audio_track_dubbed">مدبلج</string>
     <string name="empty_saved_shorts">لم يتم حفظ أي مقاطع قصيرة حتى الآن</string>
@@ -1328,7 +1327,7 @@
     <string name="player_appearance_seek_gesture_subtitle">اسحب أفقيًا على الفيديو للتقديم أو الترجيع</string>
     <string name="player_settings_subtitle_language">لغة الترجمة المفضلة</string>
     <string name="player_settings_subtitle_language_dialog_title">لغة الترجمة</string>
-    <string name="player_settings_subtitle_language_dialog_body">تُفتح الترجمة بهذا اللغة عند توفرها. وإلا يترجم نغم ميوزك مسارًا موجودًا.</string>
+    <string name="player_settings_subtitle_language_dialog_body">تُفتح الترجمة بهذا اللغة عند توفرها. وإلا يترجم Music Lite مسارًا موجودًا.</string>
     <string name="player_settings_subtitle_language_none">لا يوجد تفضيلات</string>
     <string name="player_settings_subtitle_language_none_desc">يستخدم أول مسار ترجمة تقدمه الأغنية</string>
     <string name="player_settings_auto_enable_subtitles">‎تشغيل الترجمة تلقائيًا</string>
@@ -1345,7 +1344,7 @@
     <string name="cd_short_watched">تمت مشاهدته</string>
     <string name="player_settings_shorts_pip">نافذة عائمة لمقاطع Shorts</string>
     <string name="subtitle_load_failed">تعذّر تحميل %1$s من ترجمات ‏ — حاول مرة أخرى</string>
-    <string name="notification_channel_downloads_name">تنزيلات نغم ميوزك</string>
+    <string name="notification_channel_downloads_name">تنزيلات Music Lite</string>
     <string name="notification_download_paused">متوقف مؤقتًا — ‏%1$s</string>
     <string name="notification_download_paused_hint">اضغط للاستئناف</string>
     <string name="notification_download_progress">%1$d%% • %2$s / %3$s</string>
@@ -1755,7 +1754,7 @@
         <item quantity="many">تم تحديد %1$d من %2$d</item>
         <item quantity="other">تم تحديد %1$d من %2$d</item>
     </plurals>
-    <string name="diagnostics_report_subject">تقرير تشخيص نغم ميوزك</string>
+    <string name="diagnostics_report_subject">تقرير تشخيص Music Lite</string>
     <plurals name="merge_playlist_success">
         <item quantity="one">تمت إضافة %1$d أغنية إلى \"%2$s\"</item>
         <item quantity="two">تمت إضافة %1$d أغنية إلى \"%2$s\"</item>
@@ -1900,7 +1899,7 @@
     <string name="nav_rail_state_collapsed">مطوي</string>
     <string name="diagnostics_reset_session">إعادة تعيين جلسة YouTube</string>
     <string name="diagnostics_reset_session_confirm_title">هل تريد إعادة تعيين جلسة يوتيوب؟</string>
-    <string name="diagnostics_reset_session_confirm_body">سيُنشئ نغم ميوزك هوية تشغيل جديدة. جرّب هذا الخيار إذا توقفت الفيديوهات بعد دقيقة أو تعذّر تشغيلها.\n\nقد يكون التشغيل غير مستقر لمدة دقيقة أو دقيقتين. لن تتأثر بياناتك المحفوظة.</string>
+    <string name="diagnostics_reset_session_confirm_body">سيُنشئ Music Lite هوية تشغيل جديدة. جرّب هذا الخيار إذا توقفت الفيديوهات بعد دقيقة أو تعذّر تشغيلها.\n\nقد يكون التشغيل غير مستقر لمدة دقيقة أو دقيقتين. لن تتأثر بياناتك المحفوظة.</string>
     <string name="diagnostics_reset_session_done">تمت إعادة تعيين جلسة يوتيوب. أعد فتح الفيديو للمحاولة مرة أخرى.</string>
     <string name="reset">إعادة تعيين</string>
     <plurals name="library_items_count">
@@ -2014,7 +2013,7 @@
         <item quantity="many">%d عملية استيراد</item>
         <item quantity="other">%d عملية استيراد</item>
     </plurals>
-    <string name="crash_title">تم إغلاق نغم ميوزك بشكل غير متوقع</string>
+    <string name="crash_title">تم إغلاق Music Lite بشكل غير متوقع</string>
     <string name="crash_subtitle">يبقى هذا التقرير على جهازك حتى تقوم بمشاركته.</string>
     <string name="crash_summary_error">خطأ</string>
     <string name="crash_summary_message">رسالة</string>
@@ -2027,10 +2026,10 @@
     <string name="crash_report">التقرير</string>
     <string name="crash_continue">متابعة</string>
     <string name="crash_report_copied">تم نسخ التقرير الكامل. الصقه في حقل السجلات.</string>
-    <string name="update_downloading_notification">جارٍ تنزيل نغم ميوزك %1$s</string>
-    <string name="update_ready_notification">نغم ميوزك %1$s جاهز</string>
+    <string name="update_downloading_notification">جارٍ تنزيل Music Lite %1$s</string>
+    <string name="update_ready_notification">Music Lite %1$s جاهز</string>
     <string name="update_ready_notification_text">تم التحقق. اضغط للتثبيت.</string>
-    <string name="update_title">وصل نغم ميوزك %1$s</string>
+    <string name="update_title">وصل Music Lite %1$s</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">ليس الآن</string>
     <string name="update_skip_version">تخطّي هذا الإصدار</string>
@@ -2042,11 +2041,11 @@
     <string name="update_action_allow">السماح بالتثبيت</string>
     <string name="update_action_install">تثبيت التحديث</string>
     <string name="update_action_installing">جارٍ التثبيت</string>
-    <string name="update_permission_notice">السماح لـ نغم ميوزك بتثبيت التحديثات. سيطلب Android هذا الإذن مرة واحدة.</string>
+    <string name="update_permission_notice">السماح لـ Music Lite بتثبيت التحديثات. سيطلب Android هذا الإذن مرة واحدة.</string>
     <string name="update_failed_network">توقف التنزيل. تحقق من اتصالك وحاول مرة أخرى.</string>
     <string name="update_failed_storage">لا توجد مساحة كافية للتحديث.</string>
     <string name="update_failed_checksum">لم يتطابق الملف مع الإصدار، لذا تم حذفه. حاول مرة أخرى.</string>
-    <string name="update_failed_package">لم يكن الملف تحديثًا لـ نغم ميوزك، لذا تم حذفه.</string>
+    <string name="update_failed_package">لم يكن الملف تحديثًا لـ Music Lite، لذا تم حذفه.</string>
     <string name="update_failed_install">لم يتمكن Android من تثبيت التحديث. حاول مرة أخرى.</string>
     <string name="settings_language_region_title">اللغة والمنطقة</string>
     <string name="settings_playback_title">المشغل والتشغيل</string>
@@ -2061,7 +2060,7 @@
     <string name="settings_group_system">النظام</string>
     <string name="settings_appearance_summary">السمة وأيقونة التطبيق والتخطيط وشريط التنقل</string>
     <string name="settings_language_region_summary">لغة التطبيق ولغة المحتوى والبلد</string>
-    <string name="recap_title">ملخص نغم ميوزك</string>
+    <string name="recap_title">ملخص Music Lite</string>
     <string name="recap_summary">ما استمعت إليه، شهرًا بعد شهر</string>
     <string name="recap_keywords">مغلف، الإحصائيات، الإحصاءات، الملخص، مراجعة العام، وقت المشاهدة، وقت الاستماع، الأكثر مشاهدة، أفضل الفنانين</string>
     <string name="recap_period_month">الشهر</string>
@@ -2070,7 +2069,7 @@
     <string name="recap_source_all">كل شيء</string>
     <string name="recap_source_video">الفيديوهات</string>
     <string name="recap_source_music">الموسيقى</string>
-    <string name="recap_total_time">الوقت في نغم ميوزك</string>
+    <string name="recap_total_time">الوقت في Music Lite</string>
     <string name="recap_delta_up">أكثر بـ %1$s من الوقت السابق</string>
     <string name="recap_delta_down">أقل بـ %1$s من الوقت السابق</string>
     <string name="recap_delta_same">تقريبًا مماثل كالوقت السابق</string>
@@ -2139,7 +2138,7 @@
     <string name="eq_unit_db">dB</string>
     <string name="eq_edit">تعديل المعادل الصوتي</string>
     <string name="eq_system">المعادل الصوتي للنظام</string>
-    <string name="eq_system_desc">يُضاف إلى المعادل الصوتي الخاص بـ نغم ميوزك</string>
+    <string name="eq_system_desc">يُضاف إلى المعادل الصوتي الخاص بـ Music Lite</string>
     <string name="eq_graph_description">منحنى الاستجابة، يحتوي على %1$d نطاقات ترددية. اسحب أي نقطة لتعديلها.</string>
     <string name="eq_graph_hint">اضغط على المنحنى لإضافة نطاق ترددي</string>
     <string name="eq_name">الاسم</string>
@@ -2212,7 +2211,7 @@
         <item quantity="other">تم إخفاء %1$d ملف</item>
     </plurals>
     <string name="local_manage">إدارة</string>
-    <string name="local_partial_access_title">يمكن لـ نغم ميوزك رؤية الملفات التي اخترتها فقط</string>
+    <string name="local_partial_access_title">يمكن لـ Music Lite رؤية الملفات التي اخترتها فقط</string>
     <string name="local_partial_access_body">اسمح بالوصول إلى جميع الملفات لرؤية البقية.</string>
     <string name="local_open_settings">فتح الإعدادات</string>
     <string name="local_permission_denied_body">اسمح بالوصول إلى الموسيقى من إعدادات التطبيق لعرضها هنا.</string>
@@ -2293,12 +2292,12 @@
     <string name="downloads_sort_largest">الأكبر</string>
     <string name="downloads_sort_title">العنوان</string>
     <string name="downloads_sort_channel">القناة</string>
-    <string name="downloads_storage_used">%1$s في نغم ميوزك</string>
+    <string name="downloads_storage_used">%1$s في Music Lite</string>
     <string name="downloads_storage_free">%1$s متاح</string>
     <string name="downloads_storage_videos">فيديوهات %1$s</string>
     <string name="downloads_storage_music">موسيقى %1$s</string>
     <string name="check_out_short_template">شاهد هذا المقطع القصير: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">لا يمكن لـ نغم ميوزك فتح هذا النوع من الروابط</string>
+    <string name="link_not_supported">لا يمكن لـ Music Lite فتح هذا النوع من الروابط</string>
     <string name="concurrent_downloads_title">عدد التنزيلات المتزامنة</string>
     <string name="concurrent_downloads_summary">عدد الملفات التي يتم تنزيلها في الوقت نفسه</string>
     <string name="download_location_not_writable">لا يمكن الحفظ هناك. سيتم استخدام %1$s</string>
@@ -2406,7 +2405,7 @@
     <string name="settings_segment_colour">لون %1$s</string>
     <string name="settings_truncated">%1$s…</string>
     <string name="settings_backup_exporting">جارٍ التصدير…</string>
-    <string name="settings_backup_restore_flow">استعادة من نغم ميوزك</string>
+    <string name="settings_backup_restore_flow">استعادة من Music Lite</string>
     <string name="settings_backup_source_youtube">YouTube و Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -2443,7 +2442,7 @@
     <string name="settings_changelog_all_releases">جميع الإصدارات على GitHub</string>
     <string name="settings_changelog_expand">عرض التغييرات</string>
     <string name="settings_changelog_collapse">إخفاء التغييرات</string>
-    <string name="settings_creator_role">منشئ ومطوّر نغم ميوزك</string>
+    <string name="settings_creator_role">منشئ ومطوّر Music Lite</string>
     <string name="device_info_section_device">الجهاز</string>
     <string name="device_info_section_system">‎النظام</string>
     <string name="device_info_section_display">العرض</string>
@@ -2489,9 +2488,9 @@
         <item quantity="other">تم استيراد %1$d سمة</item>
     </plurals>
     <string name="taste_title">ذوقك</string>
-    <string name="taste_summary">كيف يراك نغم ميوزك وما الذي يشكّل خلاصتك</string>
+    <string name="taste_summary">كيف يراك Music Lite وما الذي يشكّل خلاصتك</string>
     <string name="taste_keywords">الشخصية، الملف الشخصي، الخوارزمية، التوصيات، الاهتمامات، العقل، المحرك، مركز التحكم</string>
-    <string name="taste_card_hint">تعرّف على نظرة نغم ميوزك إليك</string>
+    <string name="taste_card_hint">تعرّف على نظرة Music Lite إليك</string>
     <string name="taste_card_loading">جارٍ قراءة ملفك الشخصي</string>
     <string name="taste_shape_header">تشكيل الذوق</string>
     <string name="taste_shape_description">ملفك الشخصي مقارنةً بما تشاهده في هذا الوقت من اليوم</string>
@@ -2532,9 +2531,9 @@
     <string name="taste_export_music">تصدير ملف الموسيقى</string>
     <string name="taste_import_music">استيراد ملف الموسيقى</string>
     <string name="taste_reset_music">إعادة ضبط ملف الموسيقى</string>
-    <string name="taste_reset_video_body">ينسى نغم ميوزك ما تعلّمه من استماعك.</string>
+    <string name="taste_reset_video_body">ينسى Music Lite ما تعلّمه من استماعك.</string>
     <string name="taste_reset_music_title">هل تريد إعادة ضبط ملف الموسيقى؟</string>
-    <string name="taste_reset_music_body">‏يمسح هذا ما تعلّمه نغم ميوزك من موسيقاك ويبدأ من الصفر. يبقى ملخصك كما هو.</string>
+    <string name="taste_reset_music_body">‏يمسح هذا ما تعلّمه Music Lite من موسيقاك ويبدأ من الصفر. يبقى ملخصك كما هو.</string>
     <string name="taste_trait_now">الآن %1$s</string>
     <string name="taste_reset_done">تمت إعادة ضبط الملف الشخصي</string>
     <string name="diagnostics_engine_header">تفاصيل المحرك</string>
@@ -2598,7 +2597,7 @@
     <string name="recap_ready_body">تعرّف على ما شاهدته واستمعت إليه، وشاركه إذا أحببت</string>
     <string name="recap_ready_open">فتح</string>
     <string name="recap_ready_dismiss">ليس الآن</string>
-    <string name="recap_story_intro">%1$s الخاص بك في نغم ميوزك</string>
+    <string name="recap_story_intro">%1$s الخاص بك في Music Lite</string>
     <string name="recap_story_top_channel">قناتك المفضلة</string>
     <string name="recap_story_top_channel_body">%1$s، %2$s من وقت المشاهدة</string>
     <string name="recap_story_repeat">على التكرار</string>
@@ -2615,12 +2614,12 @@
     <string name="recap_story_sponsor">الوقت الذي وفّره لك SponsorBlock</string>
     <string name="recap_story_share">‪مشاركة</string>
     <string name="recap_story_share_title">شارك ملخصك</string>
-    <string name="recap_story_share_text">%1$s الخاص بي في نغم ميوزك: %2$s</string>
+    <string name="recap_story_share_text">%1$s الخاص بي في Music Lite: %2$s</string>
     <string name="recap_story_close">إغلاق</string>
     <string name="recap_story_next">التالي</string>
     <string name="recap_story_previous">السابق</string>
     <string name="recap_story_page">الصفحة %1$d من %2$d</string>
-    <string name="recap_story_made_with">صُنع باستخدام نغم ميوزك</string>
+    <string name="recap_story_made_with">صُنع باستخدام Music Lite</string>
     <string name="recap_story_pause">إيقاف مؤقت</string>
     <string name="recap_story_play">تشغيل</string>
     <string name="recap_summary_top_channel">أكثر قناة مشاهدةً</string>
@@ -2633,8 +2632,8 @@
     <string name="playlist_exported">تم حفظ قائمة التشغيل</string>
     <string name="playlist_export_failed">تعذّر حفظ قائمة التشغيل</string>
     <string name="playlist_share_failed">تعذّرت مشاركة قائمة التشغيل</string>
-    <string name="playlist_import_not_a_playlist">هذا الملف ليس قائمة تشغيل لـ نغم ميوزك</string>
-    <string name="playlist_import_too_new">تحتاج قائمة التشغيل هذه إلى إصدار أحدث من نغم ميوزك</string>
+    <string name="playlist_import_not_a_playlist">هذا الملف ليس قائمة تشغيل لـ Music Lite</string>
+    <string name="playlist_import_too_new">تحتاج قائمة التشغيل هذه إلى إصدار أحدث من Music Lite</string>
     <string name="playlist_import_empty">لا توجد أغانٍ في قائمة التشغيل هذه لاستيرادها</string>
     <string name="playlist_import_unreadable">تعذّر قراءة هذا الملف</string>
     <string name="liked_videos_playlist">الفيديوهات التي أعجبتك</string>
@@ -2707,7 +2706,7 @@
         <item quantity="other">%d فيديو</item>
     </plurals>
     <string name="recap_empty_title">ملخصك يبدأ الآن</string>
-    <string name="recap_empty_body">يحتفظ نغم ميوزك بهذه الإحصائيات على هذا الجهاز فقط. شاهد واستمع لبعض الوقت وستمتلئ.</string>
+    <string name="recap_empty_body">يحتفظ Music Lite بهذه الإحصائيات على هذا الجهاز فقط. شاهد واستمع لبعض الوقت وستمتلئ.</string>
     <string name="recap_period_empty">لم يتم تسجيل أي شيء لهذه الفترة</string>
     <string name="recap_insights_title">أبرز ما لفت الانتباه</string>
     <string name="recap_insight_night_owl">بومة ليلية</string>
@@ -2830,7 +2829,7 @@
     <string name="lyrics_source_embedded">‎كلمات الأغنية المضمّنة</string>
     <string name="settings_section_watch_history">سجل الاستماع</string>
     <string name="pause_watch_history_title">إيقاف سجل الاستماع مؤقتًا</string>
-    <string name="pause_watch_history_subtitle">‎إيقاف حفظ ما تشاهده. سيؤدي ذلك أيضًا إلى إيقاف تعلّم نغم ميوزك مؤقتًا</string>
+    <string name="pause_watch_history_subtitle">‎إيقاف حفظ ما تشاهده. سيؤدي ذلك أيضًا إلى إيقاف تعلّم Music Lite مؤقتًا</string>
     <string name="subtitle_forced">إجباري</string>
     <string name="subtitle_track_number">المسار %1$d</string>
     <string name="subtitle_origin_file">ملف الترجمة</string>
@@ -2843,7 +2842,7 @@
     <string name="subtitle_timing_step_template">%1$s ثانية</string>
     <string name="download_subtitle_file">ملف الترجمة</string>
     <string name="download_subtitle_file_subtitle">‎حفظ الترجمة بلغتك بجانب الفيديوهات التي تُنزّل مباشرةً دون عرض القائمة</string>
-    <string name="subtitle_add_file_failed">لا يستطيع نغم ميوزك قراءة هذا الملف كترجمة</string>
+    <string name="subtitle_add_file_failed">لا يستطيع Music Lite قراءة هذا الملف كترجمة</string>
     <string name="subtitle_fullscreen_position_template">الموضع في وضع ملء الشاشة: %1$d</string>
     <string name="subtitle_fullscreen_landscape">الوضع الأفقي</string>
     <string name="subtitle_fullscreen_vertical">الوضع الرأسي</string>
@@ -3031,10 +3030,10 @@
     <string name="cache_videos_size_title">حجم ذاكرة تخزين الفيديو المؤقتة</string>
     <string name="cache_songs_size_title">حجم ذاكرة تخزين الأغاني المؤقتة</string>
     <string name="cache_artwork_size_title">حجم ذاكرة تخزين الأغلفة الفنية المؤقتة</string>
-    <string name="cache_size_applies_on_restart">يُطبق في المرة التالية التي يبدأ فيها نغم ميوزك.</string>
-    <string name="taste_learning_paused">Deep نغم ميوزك مفعّل، والتعلّم متوقف مؤقتًا</string>
+    <string name="cache_size_applies_on_restart">يُطبق في المرة التالية التي يبدأ فيها Music Lite.</string>
+    <string name="taste_learning_paused">Deep Music Lite مفعّل، والتعلّم متوقف مؤقتًا</string>
     <string name="downloads_recover_title">البحث عن التنزيلات من تثبيت سابق</string>
-    <string name="downloads_recover_body">يحفظ نغم ميوزك التنزيلات في المجلدين Download/Nagham و Music/Nagham. لعرض الملفات التي حفظها إصدار سابق من التطبيق فيهما، اسمح بالوصول إلى ملفات الفيديو والصوت.</string>
+    <string name="downloads_recover_body">يحفظ Music Lite التنزيلات في المجلدين Download/Music Lite و Music/Music Lite. لعرض الملفات التي حفظها إصدار سابق من التطبيق فيهما، اسمح بالوصول إلى ملفات الفيديو والصوت.</string>
     <string name="downloads_recover_allow">السماح بالوصول</string>
     <string name="downloads_recover_dismiss">ليس الآن</string>
     <plurals name="downloads_recovered_count">
@@ -3111,7 +3110,7 @@
     <string name="taste_evidence_once">شاهدتها مرة أو مرتين</string>
     <string name="taste_evidence_none">لم تشاهدها بعد</string>
     <string name="taste_starter_searches">عمليات بحث مقترحة</string>
-    <string name="taste_starter_searches_detail">%1$s. ستظل مستخدمة إلى أن يتعرّف نغم ميوزك على ما تشاهده.</string>
+    <string name="taste_starter_searches_detail">%1$s. ستظل مستخدمة إلى أن يتعرّف Music Lite على ما تشاهده.</string>
     <string name="home_theme_science">العلوم والتقنية</string>
     <string name="home_theme_comedy">الكوميديا</string>
     <string name="home_theme_film">الأفلام والرسوم المتحركة</string>
@@ -3195,8 +3194,8 @@
         <item quantity="zero">لا توجد فيديوهات غير مشاهدة</item>
     </plurals>
     <string name="deep_flow_on_search_title">إظهار في البحث</string>
-    <string name="deep_flow_on_search_subtitle">مفتاح تبديل Deep نغم ميوزك فوق عمليات البحث الأخيرة</string>
-    <string name="support_flow_open_collective">ادعم نغم ميوزك على Open Collective</string>
+    <string name="deep_flow_on_search_subtitle">مفتاح تبديل Deep Music Lite فوق عمليات البحث الأخيرة</string>
+    <string name="support_flow_open_collective">ادعم Music Lite على Open Collective</string>
     <string name="auto_tab_for_you">مقترح لك</string>
     <string name="auto_tab_queue">قائمة التشغيل</string>
     <string name="taste_unknown_channel">قناة غير معروفة</string>
@@ -3266,8 +3265,8 @@
     <string name="keyboard_shortcut_seek_forward">تقديم</string>
     <string name="keyboard_shortcut_play_pause">تشغيل أو إيقاف</string>
     <string name="keyboard_shortcut_exit_fullscreen">خروج من وضع ملء الشاشة</string>
-    <string name="music_service_disabled">تعذّر تشغيل الموسيقى. خدمة الموسيقى في نغم ميوزك متوقفة على هذا الجهاز.</string>
-    <string name="deep_flow_long_press_hint">اضغط مطولًا على شعار نغم ميوزك أو اسمه في الشاشة الرئيسية للتبديل إلى Deep نغم ميوزك</string>
+    <string name="music_service_disabled">تعذّر تشغيل الموسيقى. خدمة الموسيقى في Music Lite متوقفة على هذا الجهاز.</string>
+    <string name="deep_flow_long_press_hint">اضغط مطولًا على شعار Music Lite أو اسمه في الشاشة الرئيسية للتبديل إلى Deep Music Lite</string>
     <string name="nav_downloads">التنزيلات</string>
     <string name="player_settings_open_fullscreen">افتح المشغل بملء الشاشة</string>
     <string name="player_settings_open_fullscreen_subtitle">يفتح المشغل بملء الشاشة عند بدء أغنية</string>
@@ -3292,12 +3291,12 @@
     <string name="settings_resume_from_headphones_title">استئناف التشغيل من سماعات الرأس</string>
     <string name="settings_resume_from_headphones_summary">‏زر التشغيل على سماعات الرأس يعيد تشغيل آخر أغانيك</string>
     <string name="playback_background_restricted_title">نشاط التطبيق في الخلفية مقيّد</string>
-    <string name="playback_background_restricted_subtitle">قد يتوقف تطبيق نغم ميوزك عند إزالته من التطبيقات المفتوحة. اضغط للسماح له بالاستمرر في العمل.</string>
+    <string name="playback_background_restricted_subtitle">قد يتوقف تطبيق Music Lite عند إزالته من التطبيقات المفتوحة. اضغط للسماح له بالاستمرر في العمل.</string>
     <string name="music_audio_offload_title">تفريغ الصوت إلى النظام</string>
     <string name="music_audio_offload_desc">يوفّر البطارية. قد لا تُصدر بعض الهواتف أي صوت عند تفعيله</string>
     <string name="download_ask_every_time_title">اسأل في كل مرة</string>
     <string name="download_ask_every_time_summary">عند إيقاف هذا الخيار، يستخدم التنزيل جودة التنزيل الخاصة بك</string>
-    <string name="share_download_with_flow">التنزيل باستخدام نغم ميوزك</string>
+    <string name="share_download_with_flow">التنزيل باستخدام Music Lite</string>
     <string name="share_download_not_a_video">لا يوجد ما يمكن تنزيله في هذا الرابط</string>
     <string name="downloads_storage_card_title">ملخص مساحة التخزين</string>
     <string name="downloads_storage_card_summary">عرض المساحة المستخدمة والمتاحة أعلى قسم التنزيلات</string>
@@ -3368,7 +3367,7 @@
     <string name="profiles_copy_subscriptions">الاشتراكات</string>
     <string name="profiles_copy_subscriptions_summary">القنوات ومجموعات القنوات</string>
     <string name="profiles_copy_recommendations">التوصيات</string>
-    <string name="profiles_copy_recommendations_summary">ما تعلّمه نغم ميوزك عن ذوقك</string>
+    <string name="profiles_copy_recommendations_summary">ما تعلّمه Music Lite عن ذوقك</string>
     <string name="profiles_create_and_switch">إنشاء وتبديل</string>
     <string name="profiles_create">إنشاء ملف تعريفي</string>
     <string name="profiles_save">حفظ</string>
@@ -3396,8 +3395,8 @@
     <string name="description_streamed">تم البثّ</string>
     <string name="subscription_bell_alerts_off">التنبيهات متوقفة</string>
     <string name="subscription_bell_alerts_turn_on">تفعيل</string>
-    <string name="player_settings_keep_playing_after_swipe">مواصلة التشغيل بعد إغلاق نغم ميوزك</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">يستمر التشغيل عند سحب نغم ميوزك بعيدًا عن التطبيقات الحديثة</string>
+    <string name="player_settings_keep_playing_after_swipe">مواصلة التشغيل بعد إغلاق Music Lite</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">يستمر التشغيل عند سحب Music Lite بعيدًا عن التطبيقات الحديثة</string>
     <string name="linked_join_notification_title">هناك جهاز يريد الانضمام</string>
     <string name="linked_join_notification_text">طلب جهاز يحمل اسم %1$s الانضمام إلى أجهزتك المرتبطة. وافق فقط إذا كنت قد بدأت هذه العملية من ذلك الجهاز.</string>
     <plurals name="linked_received">
@@ -3418,7 +3417,7 @@
     <string name="cache_size_mb_value">%1$s ميجابايت</string>
     <string name="cache_size_gb_value">%1$s جيجابايت</string>
     <string name="buffer_cache_size_link">حجم التخزين المؤقت</string>
-    <string name="buffer_cache_size_link_summary">حجم مساحة التخزين التي تشغلها الموسيقى في نغم ميوزك</string>
+    <string name="buffer_cache_size_link_summary">حجم مساحة التخزين التي تشغلها الموسيقى في Music Lite</string>
     <string name="settings_crossfade_albums_title">إبقاء الألبومات بدون فجوات</string>
     <string name="settings_crossfade_albums_summary">عدم تطبيق التلاشي المتداخل بين مقطوعات الألبوم نفسه</string>
     <string name="settings_keywords_cache">حجم و حدود التخزين المؤقت، التخزين المؤقت للوسائط، التخزين، مساحة القرص</string>
@@ -3521,7 +3520,7 @@
     <string name="lyrics_provider_netease_desc">مزامنة الأسطر · كتالوج كبير</string>
     <string name="lyrics_provider_amll_desc">مزامنة الكلمات · كلمات الأغاني من المجتمع</string>
     <string name="notification_channel_new_version">إصدارات جديدة</string>
-    <string name="notification_channel_new_version_description">يُعلمك عند صدور إصدار جديد من نغم ميوزك</string>
+    <string name="notification_channel_new_version_description">يُعلمك عند صدور إصدار جديد من Music Lite</string>
     <string name="music_chip_load_failed">تعذّر تحميل %1$s</string>
     <string name="music_chip_empty">لا يوجد شيء هنا حاليًا</string>
     <string name="player_appearance_more_videos_gesture_title">اسحب لأعلى لمشاهدة المزيد من الفيديوهات</string>
@@ -3554,7 +3553,7 @@
     <string name="crossfade_chart_outgoing">الأغنية الحالية</string>
     <string name="crossfade_chart_incoming">الأغنية التالية</string>
     <string name="crossfade_pause">إيقاف التلاشي المتداخل مؤقتًا</string>
-    <string name="crossfade_pause_desc">حتى إعادة تشغيل نغم ميوزك</string>
+    <string name="crossfade_pause_desc">حتى إعادة تشغيل Music Lite</string>
     <string name="crossfade_resume">استئناف التلاشي المتداخل</string>
     <plurals name="app_lock_after_minutes">
         <item quantity="zero">بعد %1$d دقيقة</item>
@@ -3564,8 +3563,8 @@
         <item quantity="many">بعد %1$d دقيقة</item>
         <item quantity="other">بعد %1$d دقيقة</item>
     </plurals>
-    <string name="app_lock_prompt_title">إلغاء قفل نغم ميوزك</string>
-    <string name="app_lock_screen_title">تم قفل نغم ميوزك</string>
+    <string name="app_lock_prompt_title">إلغاء قفل Music Lite</string>
+    <string name="app_lock_screen_title">تم قفل Music Lite</string>
     <string name="app_lock_screen_body">استخدم بصمة إصبعك أو التعرّف على وجهك أو قفل الشاشة لفتحه</string>
     <string name="app_lock_unlock">‍إلغاء القفل</string>
     <string name="subscriptions_sort_most_watched">‏الأكثر مشاهدة</string>
@@ -3707,13 +3706,13 @@
     <string name="settings_keywords_ai_list">الذكاء الاصطناعي، المحتوى الرديء، مُولّد، AiSList، تصفية، حظر</string>
     <string name="ai_list_status_count_now">%1$s قناة، تم التحديث للتو</string>
     <string name="ai_list_source_title">مصدر القائمة</string>
-    <string name="ai_list_source_default">نغم ميوزك</string>
-    <string name="ai_list_source_dialog_body">استخدم خادمًا آخر ينشر القائمة، مثل خادم تستضيفه بنفسك. اترك الرابط فارغًا لاستخدام خادم نغم ميوزك.</string>
+    <string name="ai_list_source_default">Music Lite</string>
+    <string name="ai_list_source_dialog_body">استخدم خادمًا آخر ينشر القائمة، مثل خادم تستضيفه بنفسك. اترك الرابط فارغًا لاستخدام خادم Music Lite.</string>
     <string name="ai_list_source_url_hint">رابط الخادم</string>
     <string name="ai_list_source_key_hint">المفتاح العام (اختياري)</string>
     <string name="ai_list_source_key_help">مطلوب فقط عندما يوقّع الخادم القائمة بمفتاحه الخاص</string>
     <string name="ai_list_source_invalid">أدخل رابط HTTPS ومفتاحًا عامًا صالحًا من نوع Ed25519 إن وُجد</string>
-    <string name="ai_list_source_reset">استخدم خادم نغم ميوزك</string>
+    <string name="ai_list_source_reset">استخدم خادم Music Lite</string>
     <string name="ai_report_header">الإبلاغ عن قنوات الذكاء الاصطناعي</string>
     <string name="ai_report_enabled_title">أبلِغ من قائمة الفيديو</string>
     <string name="ai_report_enabled_summary">يضيف خيار «الإبلاغ عن قناة ذكاء اصطناعي» إلى قائمة كل فيديو</string>
@@ -3799,7 +3798,7 @@
     <string name="ai_lists_status_count">%1$s قناة و%2$s فنان، آخر تحديث %3$s</string>
     <string name="ai_lists_status_count_now">%1$s قناة و%2$s فنان، تم التحديث للتو</string>
     <string name="ai_music_attribution_soul_title">قائمة الموسيقى من Soul Over AI</string>
-    <string name="ai_music_attribution_soul_summary">رخصة CC BY 4.0، مع تعديلات من نغم ميوزك</string>
+    <string name="ai_music_attribution_soul_summary">رخصة CC BY 4.0، مع تعديلات من Music Lite</string>
     <string name="ai_music_attribution_blocker_title">قائمة الموسيقى من Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="settings_pause_video_muted_title">الإيقاف المؤقت عند كتم الصوت</string>
@@ -3818,13 +3817,13 @@
     <string name="group_show_in_all">إظهار في «الكل»</string>
     <string name="group_show_in_all_hidden">تظل المجموعات المخفية مستبعدة من «الكل»</string>
     <string name="downloads_folder_lost_title">اختر مجلد التنزيلات مرة أخرى</string>
-    <string name="downloads_folder_lost_body">فقد نغم ميوزك الوصول إلى المجلد الذي اخترته للتنزيلات، كما يحدث بعد إعادة التثبيت. اختره مرة أخرى للعثور على تنزيلاتك السابقة ومتابعة الحفظ هناك.</string>
+    <string name="downloads_folder_lost_body">فقد Music Lite الوصول إلى المجلد الذي اخترته للتنزيلات، كما يحدث بعد إعادة التثبيت. اختره مرة أخرى للعثور على تنزيلاتك السابقة ومتابعة الحفظ هناك.</string>
     <string name="downloads_folder_lost_choose">اختر مجلدًا</string>
     <string name="dearrow_thumbnails_only">الصور المصغّرة من DeArrow فقط</string>
     <string name="dearrow_thumbnails_only_subtitle">عدم عرض الصورة المصغّرة التي رفعها صاحب الفيديو مطلقًا</string>
     <string name="profiles_action_settings_description">الملف الشخصي: %1$s. تبديل الملف الشخصي أو فتح الإعدادات</string>
     <string name="export_playlists_title">قوائم التشغيل</string>
-    <string name="export_playlists_desc">قوائم التشغيل الخاصة بك، والمشاهدة لاحقًا، والإعجابات، ومقاطع Shorts المحفوظة في ملف واحد يمكن لـ نغم ميوزك استيراده</string>
+    <string name="export_playlists_desc">قوائم التشغيل الخاصة بك، والمشاهدة لاحقًا، والإعجابات، ومقاطع Shorts المحفوظة في ملف واحد يمكن لـ Music Lite استيراده</string>
     <string name="settings_translation_header">الترجمة</string>
     <string name="settings_translate_with">الترجمة باستخدام</string>
     <string name="translate_with_app">تطبيق الترجمة</string>
@@ -3834,7 +3833,7 @@
     <string name="translation_server_title">خادم الترجمة</string>
     <string name="settings_translation_server_summary">غير مُعيَّن</string>
     <string name="translation_server_value">%1$s · %2$s</string>
-    <string name="translation_server_dialog_body">يرسل نغم ميوزك النص الذي تترجمه إلى هذا الخادم. ليس لدى نغم ميوزك خادم خاص به.</string>
+    <string name="translation_server_dialog_body">يرسل Music Lite النص الذي تترجمه إلى هذا الخادم. ليس لدى Music Lite خادم خاص به.</string>
     <string name="translation_server_libretranslate">LibreTranslate</string>
     <string name="translation_server_lingva">Lingva</string>
     <string name="translation_server_url_hint">عنوان الخادم</string>
@@ -3868,7 +3867,7 @@
     <string name="mini_player_action_smaller">تصغير الحجم</string>
     <string name="mini_player_action_next_corner">انقل إلى الزاوية التالية</string>
     <string name="mini_player_action_tuck">إخفاء في الجانب</string>
-    <string name="newpipe_extractor_credit">من أين بدأ استخراج YouTube في نغم ميوزك</string>
+    <string name="newpipe_extractor_credit">من أين بدأ استخراج YouTube في Music Lite</string>
     <string name="player_zoomed_to_fill">تكبير لملء الشاشة</string>
     <string name="player_seek_release_to_cancel">أفلِت للإلغاء</string>
     <string name="error_members_only">فيديو للأعضاء فقط</string>

@@ -77,16 +77,28 @@ internal fun MiniBarSurface(
             }
 
             MiniBarBackground.APP_THEME -> {
-                Modifier.background(appScheme.surfaceContainerHigh)
+                Modifier
+                    .background(appScheme.surfaceContainerHigh)
+                    .border(
+                        OutlineWidth,
+                        appScheme.outline.copy(alpha = 0.45f),
+                        RoundedCornerShape(MediaMiniBarDefaults.CornerRadius),
+                    )
             }
 
             MiniBarBackground.BLACK -> {
-                Modifier.background(MusicPlayerTrueBlack)
+                Modifier
+                    .background(MusicPlayerTrueBlack)
+                    .border(
+                        OutlineWidth,
+                        appScheme.outline.copy(alpha = 0.32f),
+                        RoundedCornerShape(MediaMiniBarDefaults.CornerRadius),
+                    )
             }
 
             MiniBarBackground.OUTLINED -> {
                 Modifier
-                    .background(appScheme.surface)
+                    .background(appScheme.surfaceContainerLow)
                     .border(OutlineWidth, appScheme.outlineVariant, RoundedCornerShape(MediaMiniBarDefaults.CornerRadius))
             }
         }

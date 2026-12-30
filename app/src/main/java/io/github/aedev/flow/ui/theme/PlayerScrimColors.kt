@@ -2,10 +2,10 @@ package io.github.aedev.flow.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PlayerScrim = Color.Black
+val PlayerScrim = Color(0xFF090B10)
 
 /** Letterbox and backdrop drawn behind the video surface itself. */
-val PlayerGround = Color.Black
+val PlayerGround = Color(0xFF05060A)
 
 /** Pills, icon buttons and chips resting directly on video. */
 val PlayerScrimAffordance = PlayerScrim.copy(alpha = 0.4f)
@@ -37,7 +37,7 @@ val PlayerScrimContentSecondary = PlayerScrimContent.copy(alpha = 0.7f)
 
 val PlayerScrimContentDisabled = PlayerScrimContent.copy(alpha = 0.3f)
 
-val PlayerLiveIndicator = Color.Red
+val PlayerLiveIndicator = Color(0xFFFF6B6B)
 
 /** The rewatch curve behind the seek bar, and the brighter fill over its most-replayed stretch. */
 val PlayerHeatmapCurve = PlayerScrimContent.copy(alpha = 0.22f)
@@ -47,4 +47,4 @@ val PlayerHeatmapCurvePeak = PlayerScrimContent.copy(alpha = 0.70f)
 val PlayerHeatmapCurveEdge = PlayerScrimContent.copy(alpha = 0.55f)
 
 /** The music player's and mini player's true-black look, for OLED screens. */
-val MusicPlayerTrueBlack = Color.Black
+val MusicPlayerTrueBlack = Color(0xFF05060A)

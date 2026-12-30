@@ -98,7 +98,8 @@ fun FlowSearchField(
                 .height(PillHeight)
                 .then(if (dpad) Modifier.indication(interactionSource, ripple(focusRingShape = shape)) else Modifier),
         shape = shape,
-        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        color = MaterialTheme.colorScheme.surfaceContainer,
+        border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)),
     ) {
         Row(
             modifier =
@@ -310,7 +311,7 @@ private fun ReleaseFocusWhenKeyboardCloses() {
     LaunchedEffect(imeVisible) { if (!imeVisible) focusManager.clearFocus() }
 }
 
-private val PillHeight = 40.dp
+private val PillHeight = 44.dp
 private val PillStartPadding = 16.dp
 private val PillLeadingPadding = 12.dp
 private val PillEndPadding = 4.dp

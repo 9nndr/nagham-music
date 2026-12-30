@@ -245,7 +245,7 @@ object EnhancedMusicPlayerManager {
     private val _repeatMode = MutableStateFlow(RepeatMode.OFF)
     val repeatMode: StateFlow<RepeatMode> = _repeatMode.asStateFlow()
 
-    private val _playingFrom = MutableStateFlow("نغم ميوزك")
+    private val _playingFrom = MutableStateFlow("Music Lite")
     val playingFrom: StateFlow<String> = _playingFrom.asStateFlow()
 
     private val _isLiked = MutableStateFlow(false)
@@ -1514,7 +1514,7 @@ object EnhancedMusicPlayerManager {
         pendingSkip = null
         playerItemFiles = emptyMap()
         _currentPosition.value = 0L
-        _playingFrom.value = "نغم ميوزك"
+        _playingFrom.value = "Music Lite"
         _playerState.value = MusicPlayerState()
     }
 

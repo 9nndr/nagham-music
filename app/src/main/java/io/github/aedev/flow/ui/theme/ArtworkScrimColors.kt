@@ -7,7 +7,7 @@ import androidx.compose.ui.graphics.Color
  * these stay fixed in both themes exactly like [PlayerScrim] — the point is legible text over an
  * unknown photograph, not a tonal relationship with the page.
  */
-val ArtworkScrim = Color.Black
+val ArtworkScrim = Color(0xFF090B10)
 
 /** Text and icons resting on [ArtworkScrim]. */
 val ArtworkScrimContent = Color.White
@@ -27,7 +27,7 @@ val ArtworkScrimIndex = ArtworkScrim.copy(alpha = 0.6f)
 /** Translucent affordance resting directly on artwork. */
 val ArtworkScrimAffordance = ArtworkScrimContent.copy(alpha = 0.1f)
 
-val ArtworkLiveBadge = Color(0xFFCC0000)
+val ArtworkLiveBadge = Color(0xFFE05252)
 
 /** Stops for the bottom-up gradient that keeps a card's caption legible over its artwork. */
 fun artworkScrim(alpha: Float): Color = ArtworkScrim.copy(alpha = alpha)
