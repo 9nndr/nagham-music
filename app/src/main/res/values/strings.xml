@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Nagham Music</string>
-    <string name="app_launcher_name" translatable="false">Music Lite</string>
+    <string name="app_launcher_name">Nagham Music</string>
     <string name="subscriptions_search_placeholder">Search subscriptions ...</string>
     <string name="subscriptions_sort_label">Sort channels</string>
     <string name="subscriptions_sort_default">Default</string>
@@ -49,7 +49,7 @@
     <string name="copy_logs">Copy logs</string>
     <string name="logs_copied">Logs copied</string>
     <string name="logs_copy_failed">Couldn\'t copy logs</string>
-    <string name="channel_error_log_clip_label">Music Lite channel error log</string>
+    <string name="channel_error_log_clip_label">Nagham Music channel error log</string>
     <string name="shorts">Shorts</string>
     <string name="failed_to_load_channel">Failed to load channel</string>
     <string name="subscribers">Subscribers</string>
@@ -74,7 +74,7 @@
     <string name="local_media_empty_title">No %1$s found</string>
     <string name="local_media_empty_body">Music stored on this device will appear here.</string>
     <string name="local_media_permission_title">Permission needed</string>
-    <string name="local_media_permission_body">Allow access to your media so Music Lite can find and play local music.</string>
+    <string name="local_media_permission_body">Allow access to your media so Nagham Music can find and play local music.</string>
     <string name="local_media_grant">Grant access</string>
     <string name="library_settings_data_header"><![CDATA[Settings & Data]]></string>
     <string name="about">About</string>
@@ -293,12 +293,12 @@
     <string name="check_out_video_template">Check out this video: %1$s\nhttps://youtube.com/watch?v=%2$s</string>
     <string name="share_link_only_template">https://youtube.com/watch?v=%1$s</string>
     <string name="check_out_short_template">Check out this short: %1$s\nhttps://youtube.com/shorts/%2$s</string>
-    <string name="link_not_supported">Music Lite can\'t open this kind of link</string>
+    <string name="link_not_supported">Nagham Music can\'t open this kind of link</string>
     <string name="quality_auto">Auto</string>
     <string name="quality_auto_template">Auto (%1$dp)</string>
     <string name="quality_auto_with_resolution">Auto (%1$s)</string>
     <string name="play_mode_suggestion_title">Play Mode Suggestion</string>
-    <string name="music_service_disabled">Music can\'t play. Music Lite\'s music service is turned off on this device.</string>
+    <string name="music_service_disabled">Music can\'t play. Nagham Music\'s music service is turned off on this device.</string>
     <plurals name="channels_count">
         <item quantity="one">%d channel</item>
         <item quantity="other">%d channels</item>
@@ -545,11 +545,11 @@
     <string name="you">You</string>
     <string name="empty_downloads">No downloads yet</string>
     <string name="downloads_recover_title">Find downloads from an earlier install</string>
-    <string name="downloads_recover_body">Music Lite saves downloads in Download/Music Lite and Music/Music Lite. To list the files an earlier install saved there, allow access to videos and audio.</string>
+    <string name="downloads_recover_body">Nagham Music saves downloads in Download/Nagham and Music/Nagham. To list the files an earlier install saved there, allow access to videos and audio.</string>
     <string name="downloads_recover_allow">Allow access</string>
     <string name="downloads_recover_dismiss">Not now</string>
     <string name="downloads_folder_lost_title">Choose your download folder again</string>
-    <string name="downloads_folder_lost_body">Music Lite lost access to the folder you picked for downloads, as happens after a reinstall. Choose it again to find your earlier downloads and keep saving there.</string>
+    <string name="downloads_folder_lost_body">Nagham Music lost access to the folder you picked for downloads, as happens after a reinstall. Choose it again to find your earlier downloads and keep saving there.</string>
     <string name="downloads_folder_lost_choose">Choose folder</string>
     <plurals name="downloads_recovered_count">
         <item quantity="one">Found %d download from an earlier install</item>
@@ -715,24 +715,24 @@
     <string name="notifications_empty_body">You\'re all caught up! New updates from your subscriptions will appear here.</string>
     <!-- Settings Screen -->
     <string name="settings_title">Settings</string>
-    <string name="settings_flow_engine_header">Music Lite Engine</string>
+    <string name="settings_flow_engine_header">Nagham Music Engine</string>
     <!-- Deep Flow Mode -->
-    <string name="deep_flow_mode_title">Deep Music Lite Mode</string>
+    <string name="deep_flow_mode_title">Deep Nagham Music Mode</string>
     <string name="deep_flow_mode_subtitle">Pause learning and search history</string>
     <string name="deep_flow_expires_in">Expires in %s</string>
     <string name="deep_flow_expire_duration_title">Auto-disable after</string>
     <string name="deep_flow_save_history_title">Save to listening history</string>
     <string name="deep_flow_save_history_subtitle">Keeps listening history without using it for recommendations</string>
-    <string name="taste_learning_paused">Deep Music Lite is on, learning is paused</string>
+    <string name="taste_learning_paused">Deep Nagham Music is on, learning is paused</string>
     <string name="deep_flow_on_search_title">Show on search</string>
-    <string name="deep_flow_on_search_subtitle">A Deep Music Lite switch above recent searches</string>
-    <string name="deep_flow_long_press_hint">Long-press the Music Lite logo or name on Home to switch Deep Music Lite</string>
+    <string name="deep_flow_on_search_subtitle">A Deep Nagham Music switch above recent searches</string>
+    <string name="deep_flow_long_press_hint">Long-press the Nagham Music logo or name on Home to switch Deep Nagham Music</string>
     <string name="deep_flow_dialog_title">Pause Duration</string>
     <string name="deep_flow_dialog_body">How long should learning stay paused?</string>
-    <string name="deep_flow_enabled_message">Deep Music Lite enabled</string>
-    <string name="deep_flow_disabled_message">Deep Music Lite disabled</string>
-    <string name="deep_flow_expired_message">Deep Music Lite timer ended</string>
-    <string name="deep_flow_active_until_disabled">Deep Music Lite stays active until you turn it off</string>
+    <string name="deep_flow_enabled_message">Deep Nagham Music enabled</string>
+    <string name="deep_flow_disabled_message">Deep Nagham Music disabled</string>
+    <string name="deep_flow_expired_message">Deep Nagham Music timer ended</string>
+    <string name="deep_flow_active_until_disabled">Deep Nagham Music stays active until you turn it off</string>
     <string name="deep_flow_duration_never">Never</string>
     <string name="deep_flow_duration_1h">1 hour</string>
     <string name="deep_flow_duration_2h">2 hours</string>
@@ -747,7 +747,7 @@
     </plurals>
     <string name="settings_header_about">About</string>
     <string name="settings_header_notifications">Notifications</string>
-    <string name="settings_item_notifications_subtitle">Control which notifications Music Lite can send</string>
+    <string name="settings_item_notifications_subtitle">Control which notifications Nagham Music can send</string>
     <string name="notif_settings_title">Notification Preferences</string>
     <string name="notif_type_new_videos">New Videos</string>
     <string name="notif_type_new_videos_subtitle">Alert when an artist you follow releases something new</string>
@@ -762,22 +762,22 @@
     <string name="notif_type_reminders">Screen Time Reminders</string>
     <string name="notif_type_reminders_subtitle">Bedtime and break reminders from Time Management</string>
     <string name="notif_type_updates">App Updates</string>
-    <string name="notif_type_updates_subtitle">Get notified when a new version of Music Lite is available</string>
+    <string name="notif_type_updates_subtitle">Get notified when a new version of Nagham Music is available</string>
     <string name="notif_type_general">General Notifications</string>
     <string name="notif_type_general_subtitle">Miscellaneous app alerts and announcements</string>
     <string name="notif_system_settings">System Notification Settings</string>
     <string name="notif_system_settings_subtitle">Open Android settings to manage per-channel permissions</string>
     <string name="notif_check_interval_section_header">Feed Check Schedule</string>
     <string name="notif_master_toggle">Enable notifications</string>
-    <string name="notif_master_toggle_subtitle">Let Music Lite look for new music</string>
+    <string name="notif_master_toggle_subtitle">Let Nagham Music look for new music</string>
     <string name="notif_background_restricted_title">Background checks are restricted</string>
-    <string name="notif_background_restricted_subtitle">Android blocks checks while Music Lite is closed. Tap to allow background activity.</string>
+    <string name="notif_background_restricted_subtitle">Android blocks checks while Nagham Music is closed. Tap to allow background activity.</string>
     <string name="notif_check_interval">New music check interval</string>
     <string name="notif_check_interval_subtitle_template">Check every %s</string>
     <string name="notif_check_interval_disabled">Background notification checks are disabled</string>
     <string name="notif_check_interval_off_new_videos">Off while new music is off</string>
     <string name="notif_check_interval_dialog_title">Check Interval</string>
-    <string name="notif_check_interval_dialog_body">How often Music Lite checks for new music</string>
+    <string name="notif_check_interval_dialog_body">How often Nagham Music checks for new music</string>
     <string name="notif_interval_15m">15 minutes</string>
     <string name="notif_interval_30m">30 minutes</string>
     <string name="notif_interval_1h">1 hour</string>
@@ -790,9 +790,9 @@
     <string name="settings_item_app_language">App Language</string>
     <string name="settings_item_app_language_subtitle">Use your device language or choose one manually</string>
     <string name="settings_item_buffer_subtitle">How playback buffers</string>
-    <string name="settings_item_about_flow">About Music Lite</string>
+    <string name="settings_item_about_flow">About Nagham Music</string>
     <string name="settings_item_support">Support &amp; Donations</string>
-    <string name="settings_item_support_subtitle">Help support the development of Music Lite</string>
+    <string name="settings_item_support_subtitle">Help support the development of Nagham Music</string>
     <string name="settings_region_dialog_title">Select Region</string>
     <string name="settings_language_dialog_title">Select App Language</string>
     <string name="settings_language_system_default">System default</string>
@@ -832,9 +832,9 @@
     <string name="appearance_system_light_theme">Light mode theme</string>
     <string name="appearance_system_dark_theme">Dark mode theme</string>
     <!-- App Icon Picker -->
-    <string name="icon_name_flow_red">Music Lite Red</string>
-    <string name="icon_name_flow_light">Music Lite Light</string>
-    <string name="icon_name_flow_play">Music Lite Play</string>
+    <string name="icon_name_flow_red">Nagham Music Red</string>
+    <string name="icon_name_flow_light">Nagham Music Light</string>
+    <string name="icon_name_flow_play">Nagham Music Play</string>
     <string name="icon_name_amoled">AMOLED Dark</string>
     <string name="icon_name_monochrome">Monochrome</string>
     <string name="icon_name_ghost">Ghost</string>
@@ -943,8 +943,8 @@
     <string name="theme_name_pure_light">Pure Light</string>
     <string name="theme_name_cream_paper">Cream Paper</string>
     <string name="theme_desc_cream_paper">Warm paper tones for cosy daytime reading.</string>
-    <string name="theme_name_classic_dark">Music Lite Default</string>
-    <string name="theme_desc_classic_dark">The original Music Lite palette with the YouTube red accent.</string>
+    <string name="theme_name_classic_dark">Nagham Music Default</string>
+    <string name="theme_desc_classic_dark">The original Nagham Music palette with the YouTube red accent.</string>
     <string name="theme_name_true_black">True Black</string>
     <string name="theme_name_monochrome">Monochrome</string>
     <string name="theme_desc_monochrome">A neutral, distraction-free palette with maximum clarity.</string>
@@ -1010,7 +1010,7 @@
     <string name="content_settings_title_lines_unlimited">No limit</string>
     <string name="settings_section_watch_history">Listening history</string>
     <string name="pause_watch_history_title">Pause listening history</string>
-    <string name="pause_watch_history_subtitle">Stop saving what you watch. Deep Music Lite also pauses learning</string>
+    <string name="pause_watch_history_subtitle">Stop saving what you watch. Deep Nagham Music also pauses learning</string>
     <string name="content_settings_restored_music_mini_player_title">Show restored music mini player</string>
     <string name="content_settings_restored_music_mini_player_subtitle">Show your last music session after it\'s restored</string>
     <string name="settings_open_music_player_on_play_title">Open the full player for new songs</string>
@@ -1051,8 +1051,8 @@
     <string name="player_settings_background_play">Background Play</string>
     <string name="pip_listen_in_background">Listen in background</string>
     <string name="player_settings_background_play_subtitle">Continue playing when app is in background</string>
-    <string name="player_settings_keep_playing_after_swipe">Keep playing after closing Music Lite</string>
-    <string name="player_settings_keep_playing_after_swipe_subtitle">Playback continues when you swipe Music Lite away from recent apps</string>
+    <string name="player_settings_keep_playing_after_swipe">Keep playing after closing Nagham Music</string>
+    <string name="player_settings_keep_playing_after_swipe_subtitle">Playback continues when you swipe Nagham Music away from recent apps</string>
     <string name="player_settings_shorts_playback_mode_loop">Loop the current clip</string>
     <string name="player_settings_shorts_playback_mode_auto_next">Play the next clip automatically</string>
     <string name="player_settings_shorts_playback_mode_auto_interval">Auto-scroll after custom time</string>
@@ -1185,7 +1185,7 @@
     <string name="player_settings_audio_original_desc">Uses the song\'s original audio track</string>
     <string name="player_settings_subtitle_language">Preferred Subtitle Language</string>
     <string name="player_settings_subtitle_language_dialog_title">Subtitle Language</string>
-    <string name="player_settings_subtitle_language_dialog_body">Captions open in this language when available. Otherwise Music Lite translates an existing track.</string>
+    <string name="player_settings_subtitle_language_dialog_body">Captions open in this language when available. Otherwise Nagham Music translates an existing track.</string>
     <string name="player_settings_subtitle_language_none">No preference</string>
     <string name="player_settings_subtitle_language_none_desc">Uses the first caption track the song offers</string>
     <string name="player_settings_auto_enable_subtitles">Turn Captions On Automatically</string>
@@ -1292,7 +1292,7 @@
     <string name="cache_videos_size_title">Video cache size</string>
     <string name="cache_songs_size_title">Song cache size</string>
     <string name="cache_artwork_size_title">Artwork cache size</string>
-    <string name="cache_size_applies_on_restart">Applies the next time Music Lite starts.</string>
+    <string name="cache_size_applies_on_restart">Applies the next time Nagham Music starts.</string>
     <string name="cache_size_custom">Custom…</string>
     <string name="cache_size_custom_field">Size</string>
     <string name="cache_size_custom_range">From 50 MB to 50 GB</string>
@@ -1301,7 +1301,7 @@
     <string name="cache_size_mb_value">%1$s MB</string>
     <string name="cache_size_gb_value">%1$s GB</string>
     <string name="buffer_cache_size_link">Cache size</string>
-    <string name="buffer_cache_size_link_summary">How much music Music Lite keeps on disk</string>
+    <string name="buffer_cache_size_link_summary">How much music Nagham Music keeps on disk</string>
     <string name="btn_back">Back</string>
     <string name="back">Back</string>
     <string name="btn_close">Close</string>
@@ -1334,7 +1334,7 @@
     <string name="select_all">Select all</string>
     <string name="deselect_all">Deselect all</string>
     <!-- Time Management Screen -->
-    <string name="stats_disclaimer">Based on your listening history in Music Lite.</string>
+    <string name="stats_disclaimer">Based on your listening history in Nagham Music.</string>
     <string name="tools_to_manage_time">Tools to manage your time</string>
     <string name="bedtime_notification_note">A notification will be sent at start time.</string>
     <string name="reminder_frequency">Reminder frequency</string>
@@ -1423,10 +1423,10 @@
         <item quantity="other">%1$d days</item>
     </plurals>
     <!-- Import Data Screen -->
-    <string name="import_flow_backup_success">Music Lite backup imported successfully</string>
-    <string name="import_flow_backup_failed_template">Failed to import Music Lite backup: %1$s</string>
-    <string name="import_flow_backup_item_title">Import Music Lite Backup</string>
-    <string name="import_flow_backup_desc">Restore your history, settings, and subscriptions from a Music Lite backup file.</string>
+    <string name="import_flow_backup_success">Nagham Music backup imported successfully</string>
+    <string name="import_flow_backup_failed_template">Failed to import Nagham Music backup: %1$s</string>
+    <string name="import_flow_backup_item_title">Import Nagham Music Backup</string>
+    <string name="import_flow_backup_desc">Restore your history, settings, and subscriptions from a Nagham Music backup file.</string>
     <string name="import_from_newpipe">Import from NewPipe</string>
     <string name="import_from_newpipe_desc">Import subscriptions from a NewPipe export file (JSON).</string>
     <string name="import_from_libretube">Import from LibreTube</string>
@@ -1534,9 +1534,9 @@
     </plurals>
     <string name="performance_optimization_note">More at once can be faster but uses more battery and heat.</string>
     <string name="location_dialog_subtitle">Choose where downloaded files are saved on your device.</string>
-    <string name="location_downloads_label">Downloads / Music Lite</string>
+    <string name="location_downloads_label">Downloads / Nagham</string>
     <string name="location_internal_app_label">Internal App Storage</string>
-    <string name="location_internal_app_desc">Private to Music Lite. Removed if you uninstall.</string>
+    <string name="location_internal_app_desc">Private to Nagham Music. Removed if you uninstall.</string>
     <string name="location_custom_saf_label">Browse…</string>
     <string name="location_custom_saf_desc">Pick any folder using the system file picker</string>
     <string name="download_location_not_writable">Can\'t save there. Using %1$s</string>
@@ -1551,16 +1551,16 @@
     </plurals>
     <!-- Donations Screen -->
     <string name="support_donations_title">Support &amp; Donations</string>
-    <string name="support_flow_dev_title">Support Music Lite Development</string>
-    <string name="support_flow_dev_desc">If Music Lite is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
-    <string name="support_flow_open_collective">Support Music Lite on Open Collective</string>
-    <string name="support_flow_patreon">Support Music Lite on Patreon</string>
+    <string name="support_flow_dev_title">Support Nagham Music Development</string>
+    <string name="support_flow_dev_desc">If Nagham Music is useful to you, you can support it on Open Collective, Patreon or with crypto below. Thank you!</string>
+    <string name="support_flow_open_collective">Support Nagham Music on Open Collective</string>
+    <string name="support_flow_patreon">Support Nagham Music on Patreon</string>
     <string name="thank_you_support_message">Thank you for your support! ❤️</string>
     <string name="address_copied_toast">Address copied to clipboard</string>
     <string name="donation_address_clip_label">Donation Address</string>
     <!-- One-time support prompt -->
-    <string name="donation_prompt_title">Enjoying Music Lite?</string>
-    <string name="donation_prompt_message">Music Lite is free, open source and ad-free. If it earned a spot on your phone, a little support keeps it going.</string>
+    <string name="donation_prompt_title">Enjoying Nagham Music?</string>
+    <string name="donation_prompt_message">Nagham Music is free, open source and ad-free. If it earned a spot on your phone, a little support keeps it going.</string>
     <string name="donation_method_open_collective" translatable="false">Open Collective</string>
     <string name="donation_method_patreon" translatable="false">Patreon</string>
     <string name="donation_prompt_support">Support development</string>
@@ -1575,13 +1575,13 @@
     <string name="about_reddit_subtitle">r/Flow_Official</string>
     <string name="github_subtitle">Source code &amp; Issues</string>
     <string name="newpipe_extractor_title">NewPipe Extractor</string>
-    <string name="newpipe_extractor_credit">Where Music Lite\'s YouTube extraction began</string>
+    <string name="newpipe_extractor_credit">Where Nagham Music\'s YouTube extraction began</string>
     <string name="about_license">License</string>
     <string name="about_notices">Open source notices</string>
     <string name="about_notices_summary">Word lists and code from other projects</string>
     <string name="about_license_name">GNU GPL v3</string>
     <string name="about_changelog">Changelog</string>
-    <string name="whats_new_in_flow">What\'s new in Music Lite</string>
+    <string name="whats_new_in_flow">What\'s new in Nagham Music</string>
     <string name="about_device_info">Device Info</string>
     <string name="loading_ellipsis">Loading...</string>
     <string name="no_changelog_found_message">No changelog found.</string>
@@ -1707,7 +1707,7 @@
     <string name="persona_initiate_title">The Initiate</string>
     <string name="persona_initiate_description">Just getting started. Your profile is still forming.</string>
     <string name="persona_audiophile_title">The Audiophile</string>
-    <string name="persona_audiophile_description">You use Music Lite mostly for Music. The vibe is everything.</string>
+    <string name="persona_audiophile_description">You use Nagham Music mostly for Music. The vibe is everything.</string>
     <string name="persona_livewire_title">The Livewire</string>
     <string name="persona_livewire_description">You love the raw energy of Livestreams and premieres.</string>
     <string name="persona_night_owl_title">The Night Owl</string>
@@ -1795,7 +1795,7 @@
     <string name="settings_resume_from_headphones_title">Resume from headphones</string>
     <string name="settings_resume_from_headphones_summary">A Play button on headphones restarts your last songs</string>
     <string name="playback_background_restricted_title">Background activity is restricted</string>
-    <string name="playback_background_restricted_subtitle">Your phone may stop Music Lite when you swipe it away. Tap to allow it.</string>
+    <string name="playback_background_restricted_subtitle">Your phone may stop Nagham Music when you swipe it away. Tap to allow it.</string>
     <string name="music_content_language_title">Content language</string>
     <string name="music_content_language_follow_app">Follow app language</string>
     <string name="music_content_language_dialog_title">Select content language</string>
@@ -1920,7 +1920,7 @@
     <string name="eq_spatial_high">High</string>
     <string name="eq_edit">Edit equalizer</string>
     <string name="eq_system">System equalizer</string>
-    <string name="eq_system_desc">Adds to Music Lite\'s own equalizer</string>
+    <string name="eq_system_desc">Adds to Nagham Music\'s own equalizer</string>
     <string name="eq_graph_description">Response curve, %1$d bands. Drag a point to change it.</string>
     <string name="eq_graph_hint">Tap the curve to add a band</string>
     <string name="eq_name">Name</string>
@@ -2029,7 +2029,7 @@
     <string name="download_menu_style_compact">Compact</string>
     <string name="download_ask_every_time_title">Ask every time</string>
     <string name="download_ask_every_time_summary">When off, Download uses your download quality</string>
-    <string name="share_download_with_flow">Download with Music Lite</string>
+    <string name="share_download_with_flow">Download with Nagham Music</string>
     <string name="share_download_not_a_video">Nothing to download in this link</string>
     <string name="downloads_storage_card_title">Storage summary</string>
     <string name="downloads_storage_card_summary">Show the space used and free at the top of Downloads</string>
@@ -2093,14 +2093,14 @@
     <string name="check_for_updates">Check for Updates</string>
     <string name="check_for_updates_subtitle">Tap to check for the latest version</string>
     <string name="checking_for_updates">Checking for updates…</string>
-    <string name="flow_is_up_to_date">Music Lite is up to date!</string>
+    <string name="flow_is_up_to_date">Nagham Music is up to date!</string>
     <string name="update_check_failed">Couldn\'t check for updates. Check your connection.</string>
     <!-- Export / Import Flow Engine data (Settings + ImportDataScreen) -->
     <string name="export_engine_data">Export Engine Profile</string>
     <string name="export_engine_data_subtitle">Back up your AI personality &amp; learning data</string>
     <string name="export_engine_success">Engine profile exported successfully</string>
     <string name="export_engine_failed">Failed to export engine profile</string>
-    <string name="import_engine_data">Import Music Lite Engine Data</string>
+    <string name="import_engine_data">Import Nagham Music Engine Data</string>
     <string name="import_engine_data_desc">Restore your AI personality profile from a backup file</string>
     <string name="import_engine_success">Engine profile restored successfully</string>
     <string name="import_engine_failed">Failed to import engine profile</string>
@@ -2247,7 +2247,7 @@
     <string name="settings_item_diagnostics">Diagnostics</string>
     <string name="settings_item_diagnostics_subtitle">View error logs and crash reports</string>
     <string name="diagnostics_title">Diagnostics</string>
-    <string name="diagnostics_report_subject">Music Lite Diagnostics Report</string>
+    <string name="diagnostics_report_subject">Nagham Music Diagnostics Report</string>
     <string name="diagnostics_tab_session">Session Logs</string>
     <string name="diagnostics_tab_crashes">Crash Reports</string>
     <string name="diagnostics_copy">Copy report</string>
@@ -2257,7 +2257,7 @@
     <string name="diagnostics_clear_confirm_body">All saved crash reports will be deleted. This cannot be undone.</string>
     <string name="diagnostics_reset_session">Reset YouTube session</string>
     <string name="diagnostics_reset_session_confirm_title">Reset YouTube session?</string>
-    <string name="diagnostics_reset_session_confirm_body">Music Lite will build a new playback identity. Try this if videos stop after a minute or won\'t play.\n\nPlayback may be rough for a minute or two. Your saved data is not affected.</string>
+    <string name="diagnostics_reset_session_confirm_body">Nagham Music will build a new playback identity. Try this if videos stop after a minute or won\'t play.\n\nPlayback may be rough for a minute or two. Your saved data is not affected.</string>
     <string name="diagnostics_reset_session_done">YouTube session reset. Reopen the video to try again.</string>
     <string name="diagnostics_profiles_section">Profiles (debug)</string>
     <string name="diagnostics_profiles_footer">Debug builds only. Switching restarts the app.</string>
@@ -2326,7 +2326,7 @@
     <string name="profiles_copy_subscriptions">Subscriptions</string>
     <string name="profiles_copy_subscriptions_summary">Channels and channel groups</string>
     <string name="profiles_copy_recommendations">Recommendations</string>
-    <string name="profiles_copy_recommendations_summary">What Music Lite has learned about your taste</string>
+    <string name="profiles_copy_recommendations_summary">What Nagham Music has learned about your taste</string>
     <string name="profiles_create_and_switch">Create and switch</string>
     <string name="profiles_create">Create profile</string>
     <string name="profiles_save">Save</string>
@@ -2412,9 +2412,9 @@
     <!-- Shorts playback speed (#496) -->
     <!-- Export / delete watch history (#507) -->
     <string name="export_watch_history_title">Watch history</string>
-    <string name="export_watch_history_desc">Export as YouTube-history JSON (imports into LibreTube and Music Lite)</string>
+    <string name="export_watch_history_desc">Export as YouTube-history JSON (imports into LibreTube and Nagham Music)</string>
     <string name="export_playlists_title">Playlists</string>
-    <string name="export_playlists_desc">Your playlists, Watch later, likes and Saved Shorts in one file Music Lite can import</string>
+    <string name="export_playlists_desc">Your playlists, Watch later, likes and Saved Shorts in one file Nagham Music can import</string>
     <string name="history_export_failed">Failed to export watch history</string>
     <string name="history_delete_shorts">Delete Shorts from history</string>
     <string name="history_delete_shorts_title">Delete Shorts?</string>
@@ -2428,7 +2428,7 @@
     <string name="no_match_found">No match found</string>
     <string name="recognition_error">Recognition failed</string>
     <string name="try_again">Try again</string>
-    <string name="search_in_flow">Search in Music Lite</string>
+    <string name="search_in_flow">Search in Nagham Music</string>
     <string name="recognition_search_history">Search recognized songs</string>
     <string name="recognition_history_empty">Recognized songs will appear here</string>
     <string name="recognition_clear_history">Clear history?</string>
@@ -2455,14 +2455,14 @@
     <string name="discord_presence_account">Discord account</string>
     <string name="discord_presence_privacy_section">Privacy and account risk</string>
     <string name="discord_presence_privacy_title">Privacy</string>
-    <string name="discord_presence_privacy_body">Music Lite shares the title, creator, artwork and progress of what you play. Off by default. Your Discord token is encrypted and never logged.</string>
+    <string name="discord_presence_privacy_body">Nagham Music shares the title, creator, artwork and progress of what you play. Off by default. Your Discord token is encrypted and never logged.</string>
     <string name="discord_presence_gateway_warning">This signs in with your Discord token instead of an official login. It breaks Discord\'s Terms of Service and can get your account limited or banned.</string>
     <string name="discord_presence_risk_dialog_title">Accept Discord account risk?</string>
-    <string name="discord_presence_risk_dialog_body">Connecting gives Music Lite your Discord token. It stays encrypted on this device and is only sent to Discord. This method breaks Discord\'s Terms of Service, so your account could be limited or banned.</string>
+    <string name="discord_presence_risk_dialog_body">Connecting gives Nagham Music your Discord token. It stays encrypted on this device and is only sent to Discord. This method breaks Discord\'s Terms of Service, so your account could be limited or banned.</string>
     <string name="discord_presence_risk_accept">I understand, connect</string>
     <string name="discord_error_not_initialized">Discord Rich Presence has not initialized.</string>
     <string name="discord_error_enable_before_connect">Enable Discord Rich Presence before connecting an account.</string>
-    <string name="discord_error_open_flow">Open Music Lite before connecting Discord.</string>
+    <string name="discord_error_open_flow">Open Nagham Music before connecting Discord.</string>
     <string name="discord_error_connection_in_progress">A Discord connection is already in progress.</string>
     <string name="discord_error_login_timeout">Discord sign-in timed out.</string>
     <string name="discord_error_login_cancelled">Discord connection was cancelled.</string>
@@ -2476,7 +2476,7 @@
     <string name="discord_error_heartbeat_unacknowledged">Discord Gateway heartbeat was not acknowledged.</string>
     <string name="discord_error_heartbeat_failed">Discord Gateway heartbeat failed.</string>
     <string name="discord_account_fallback">Discord user</string>
-    <string name="discord_presence_playing_fallback">Playing in Music Lite</string>
+    <string name="discord_presence_playing_fallback">Playing in Nagham Music</string>
     <string name="discord_presence_by_creator">by %1$s</string>
     <!-- Android TV -->
     <string name="settings_item_interface_mode">Interface mode</string>
@@ -2490,7 +2490,7 @@
     <string name="interface_mode_tv_summary">Always use the remote-friendly television interface</string>
     <string name="tv_player_queue">Queue</string>
     <string name="tv_remote_guide_title">Remote &amp; keypad guide</string>
-    <string name="tv_remote_guide_subtitle">A quick reference for navigating Music Lite from the couch</string>
+    <string name="tv_remote_guide_subtitle">A quick reference for navigating Nagham Music from the couch</string>
     <string name="tv_guide_navigation_title">Navigation</string>
     <string name="tv_guide_search_title">Search &amp; browse</string>
     <string name="tv_guide_playback_title">Playback</string>
@@ -2544,7 +2544,7 @@
     <string name="ui_search_songs_to_add">Search songs to add…</string>
     <string name="ui_try_sabr_download">Try SABR Download</string>
     <string name="ui_audio_only">Audio Only</string>
-    <string name="crash_title">Music Lite closed unexpectedly</string>
+    <string name="crash_title">Nagham Music closed unexpectedly</string>
     <string name="crash_subtitle">This report stays on your device until you share it.</string>
     <string name="crash_summary_error">Error</string>
     <string name="crash_summary_message">Message</string>
@@ -2612,7 +2612,7 @@
     <string name="notification_downloading">Downloading: %1$s</string>
     <string name="notification_download_complete">Download complete</string>
     <string name="notification_download_failed">Download failed</string>
-    <string name="notification_channel_downloads_name">Music Lite Downloads</string>
+    <string name="notification_channel_downloads_name">Nagham Music Downloads</string>
     <!-- Download notification subtitle while paused; %1$s is the reason or a hint -->
     <string name="notification_download_paused">Paused — %1$s</string>
     <string name="notification_download_paused_hint">tap to resume</string>
@@ -2638,10 +2638,10 @@
     </plurals>
     <string name="notification_update_available">Update Available: %1$s</string>
     <string name="notification_tap_to_update">Tap to update to the latest version.</string>
-    <string name="update_downloading_notification">Downloading Music Lite %1$s</string>
-    <string name="update_ready_notification">Music Lite %1$s is ready</string>
+    <string name="update_downloading_notification">Downloading Nagham Music %1$s</string>
+    <string name="update_ready_notification">Nagham Music %1$s is ready</string>
     <string name="update_ready_notification_text">Verified. Tap to install.</string>
-    <string name="update_title">Music Lite %1$s is here</string>
+    <string name="update_title">Nagham Music %1$s is here</string>
     <string name="update_version_change">%1$s → %2$s</string>
     <string name="update_not_now">Not now</string>
     <string name="update_skip_version">Skip this version</string>
@@ -2657,11 +2657,11 @@
     <string name="update_action_allow">Allow installs</string>
     <string name="update_action_install">Install update</string>
     <string name="update_action_installing">Installing</string>
-    <string name="update_permission_notice">Allow Music Lite to install updates. Android asks for this once.</string>
+    <string name="update_permission_notice">Allow Nagham Music to install updates. Android asks for this once.</string>
     <string name="update_failed_network">The download stopped. Check your connection and try again.</string>
     <string name="update_failed_storage">There is not enough space for the update.</string>
     <string name="update_failed_checksum">The file did not match the release, so it was deleted. Try again.</string>
-    <string name="update_failed_package">The file was not a Music Lite update, so it was deleted.</string>
+    <string name="update_failed_package">The file was not a Nagham Music update, so it was deleted.</string>
     <string name="update_failed_install">Android could not install the update. Try again.</string>
     <string name="notification_watch_later_reminder">Reminder to listen later</string>
     <string name="notification_video_live">Playing now</string>
@@ -2683,7 +2683,7 @@
     <string name="notification_channel_reminders">Reminders</string>
     <string name="notification_channel_updates">App Updates</string>
     <string name="notification_channel_new_version">New versions</string>
-    <string name="notification_channel_new_version_description">Tells you when a new version of Music Lite is out</string>
+    <string name="notification_channel_new_version_description">Tells you when a new version of Nagham Music is out</string>
     <string name="notification_channel_imports">Data Import</string>
     <!-- Localization follow-up: errors and import screens (#738) -->
     <string name="error_no_internet_found">No internet connection found</string>
@@ -2736,7 +2736,7 @@
         <item quantity="other">%1$d files hidden</item>
     </plurals>
     <string name="local_manage">Manage</string>
-    <string name="local_partial_access_title">Music Lite can see only the files you picked</string>
+    <string name="local_partial_access_title">Nagham Music can see only the files you picked</string>
     <string name="local_partial_access_body">Allow access to all files to see the rest.</string>
     <string name="local_open_settings">Open settings</string>
     <string name="local_permission_denied_body">Allow access to music in the app settings to see it here.</string>
@@ -2797,7 +2797,7 @@
     <string name="downloads_sort_largest">Largest</string>
     <string name="downloads_sort_title">Title</string>
     <string name="downloads_sort_channel">Channel</string>
-    <string name="downloads_storage_used">%1$s in Music Lite</string>
+    <string name="downloads_storage_used">%1$s in Nagham Music</string>
     <string name="downloads_storage_free">%1$s free</string>
     <string name="downloads_storage_music">Music %1$s</string>
     <string name="downloads_section_in_progress">In progress</string>
@@ -2943,7 +2943,7 @@
     <string name="translation_server_title">Translation server</string>
     <string name="settings_translation_server_summary">Not set</string>
     <string name="translation_server_value">%1$s · %2$s</string>
-    <string name="translation_server_dialog_body">Music Lite sends the text you translate to this server. Music Lite has no server of its own.</string>
+    <string name="translation_server_dialog_body">Nagham Music sends the text you translate to this server. Nagham Music has no server of its own.</string>
     <string name="translation_server_libretranslate">LibreTranslate</string>
     <string name="translation_server_lingva">Lingva</string>
     <string name="translation_server_url_hint">Server address</string>
@@ -3002,7 +3002,7 @@
     <string name="crossfade_chart_outgoing">Current song</string>
     <string name="crossfade_chart_incoming">Next song</string>
     <string name="crossfade_pause">Pause crossfade</string>
-    <string name="crossfade_pause_desc">Until Music Lite restarts</string>
+    <string name="crossfade_pause_desc">Until Nagham Music restarts</string>
     <string name="crossfade_resume">Resume crossfade</string>
     <string name="settings_quality_tab_video">Video</string>
     <string name="settings_quality_tab_shorts">Shorts</string>
@@ -3061,7 +3061,7 @@
     <string name="settings_segment_colour">Colour for %1$s</string>
     <string name="settings_truncated">%1$s…</string>
     <string name="settings_backup_exporting">Exporting…</string>
-    <string name="settings_backup_restore_flow">Restore from Music Lite</string>
+    <string name="settings_backup_restore_flow">Restore from Nagham Music</string>
     <string name="settings_backup_source_youtube">YouTube and Google Takeout</string>
     <string name="settings_backup_source_newpipe">NewPipe</string>
     <string name="settings_backup_source_libretube">LibreTube</string>
@@ -3119,7 +3119,7 @@
     <string name="settings_changelog_all_releases">All releases on GitHub</string>
     <string name="settings_changelog_expand">Show changes</string>
     <string name="settings_changelog_collapse">Hide changes</string>
-    <string name="settings_creator_role">Creator and developer of Music Lite</string>
+    <string name="settings_creator_role">Creator and developer of Nagham Music</string>
     <string name="device_info_section_device">Device</string>
     <string name="device_info_section_system">System</string>
     <string name="device_info_section_display">Display</string>
@@ -3163,9 +3163,9 @@
     </plurals>
     <!-- Your taste -->
     <string name="taste_title">Your taste</string>
-    <string name="taste_summary">How Music Lite sees you, and what shapes your feed</string>
+    <string name="taste_summary">How Nagham Music sees you, and what shapes your feed</string>
     <string name="taste_keywords">persona, profile, algorithm, recommendations, interests, brain, engine, control center</string>
-    <string name="taste_card_hint">See how Music Lite sees you</string>
+    <string name="taste_card_hint">See how Nagham Music sees you</string>
     <string name="taste_card_loading">Reading your profile</string>
     <string name="taste_shape_header">Taste shape</string>
     <string name="taste_shape_description">Your profile against what you watch at this time of day</string>
@@ -3209,17 +3209,17 @@
     <string name="taste_export_music">Export music profile</string>
     <string name="taste_import_music">Import music profile</string>
     <string name="taste_reset_music">Reset music profile</string>
-    <string name="taste_reset_video_body">Music Lite forgets what it learned from your listening.</string>
+    <string name="taste_reset_video_body">Nagham Music forgets what it learned from your listening.</string>
     <string name="taste_reset_music_title">Reset music profile?</string>
-    <string name="taste_reset_music_body">This clears what Music Lite learned from your music and starts again from zero. Your recap stays.</string>
+    <string name="taste_reset_music_body">This clears what Nagham Music learned from your music and starts again from zero. Your recap stays.</string>
     <string name="taste_trait_now">Now %1$s</string>
     <string name="taste_reset_done">Profile reset</string>
     <string name="diagnostics_engine_header">Engine details</string>
     <string name="diagnostics_engine_queries_none">None yet</string>
     <string name="taste_starter_searches">Starter searches</string>
-    <string name="taste_starter_searches_detail">%1$s. Used until Music Lite learns what you watch.</string>
+    <string name="taste_starter_searches_detail">%1$s. Used until Nagham Music learns what you watch.</string>
     <!-- Flow Recap -->
-    <string name="recap_title">Music Lite Recap</string>
+    <string name="recap_title">Nagham Music Recap</string>
     <string name="recap_summary">What you listened to, month by month</string>
     <string name="recap_keywords">wrapped, stats, statistics, recap, year in review, watch time, listening time, most watched, top artists</string>
     <string name="recap_period_month">Month</string>
@@ -3228,7 +3228,7 @@
     <string name="recap_source_all">Everything</string>
     <string name="recap_source_video">Videos</string>
     <string name="recap_source_music">Music</string>
-    <string name="recap_total_time">Time in Music Lite</string>
+    <string name="recap_total_time">Time in Nagham Music</string>
     <string name="recap_delta_up">%1$s more than the time before</string>
     <string name="recap_delta_down">%1$s less than the time before</string>
     <string name="recap_delta_same">About the same as the time before</string>
@@ -3305,7 +3305,7 @@
         <item quantity="other">%d videos</item>
     </plurals>
     <string name="recap_empty_title">Your recap starts now</string>
-    <string name="recap_empty_body">Music Lite keeps these stats on this device only. Watch and listen for a while and they fill in.</string>
+    <string name="recap_empty_body">Nagham Music keeps these stats on this device only. Watch and listen for a while and they fill in.</string>
     <string name="recap_period_empty">Nothing recorded for this period</string>
     <string name="recap_insights_title">What stood out</string>
     <string name="recap_insight_night_owl">Night owl</string>
@@ -3326,7 +3326,7 @@
     <string name="recap_ready_body">See what you watched and listened to, and share it if you like</string>
     <string name="recap_ready_open">Open</string>
     <string name="recap_ready_dismiss">Not now</string>
-    <string name="recap_story_intro">Your %1$s in Music Lite</string>
+    <string name="recap_story_intro">Your %1$s in Nagham Music</string>
     <plurals name="recap_story_intro_body">
         <item quantity="one">Spread over %d day</item>
         <item quantity="other">Spread over %d days</item>
@@ -3347,12 +3347,12 @@
     <string name="recap_story_sponsor">Time SponsorBlock gave back</string>
     <string name="recap_story_share">Share</string>
     <string name="recap_story_share_title">Share your recap</string>
-    <string name="recap_story_share_text">My %1$s in Music Lite: %2$s</string>
+    <string name="recap_story_share_text">My %1$s in Nagham Music: %2$s</string>
     <string name="recap_story_close">Close</string>
     <string name="recap_story_next">Next</string>
     <string name="recap_story_previous">Previous</string>
     <string name="recap_story_page">Page %1$d of %2$d</string>
-    <string name="recap_story_made_with">Made with Music Lite</string>
+    <string name="recap_story_made_with">Made with Nagham Music</string>
     <string name="recap_story_pause">Pause</string>
     <string name="recap_story_play">Play</string>
     <string name="recap_summary_top_channel">Top channel</string>
@@ -3376,8 +3376,8 @@
         <item quantity="other">Imported %d playlists</item>
     </plurals>
     <string name="playlist_share_failed">Couldn\'t share the playlist</string>
-    <string name="playlist_import_not_a_playlist">This file isn\'t a Music Lite playlist</string>
-    <string name="playlist_import_too_new">This playlist needs a newer version of Music Lite</string>
+    <string name="playlist_import_not_a_playlist">This file isn\'t a Nagham Music playlist</string>
+    <string name="playlist_import_too_new">This playlist needs a newer version of Nagham Music</string>
     <string name="playlist_import_empty">This playlist has no songs to import</string>
     <string name="playlist_import_unreadable">Couldn\'t read this file</string>
     <plurals name="playlist_imported">
@@ -3574,8 +3574,8 @@
         <item quantity="one">After %1$d minute</item>
         <item quantity="other">After %1$d minutes</item>
     </plurals>
-    <string name="app_lock_prompt_title">Unlock Music Lite</string>
-    <string name="app_lock_screen_title">Music Lite is locked</string>
+    <string name="app_lock_prompt_title">Unlock Nagham Music</string>
+    <string name="app_lock_screen_title">Nagham Music is locked</string>
     <string name="app_lock_screen_body">Use your fingerprint, face or screen lock to open it</string>
     <string name="app_lock_unlock">Unlock</string>
     <string name="ai_list_title">AI content</string>
@@ -3607,18 +3607,18 @@
     <string name="ai_lists_status_count">%1$s channels and %2$s artists, updated %3$s</string>
     <string name="ai_lists_status_count_now">%1$s channels and %2$s artists, updated just now</string>
     <string name="ai_music_attribution_soul_title">Music list by Soul Over AI</string>
-    <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by Music Lite</string>
+    <string name="ai_music_attribution_soul_summary">CC BY 4.0, changed by Nagham Music</string>
     <string name="ai_music_attribution_blocker_title">Music list by Spotify AI Blocker</string>
     <string name="ai_music_attribution_blocker_summary">MIT, © CennoxX</string>
     <string name="ai_list_source_title">List source</string>
-    <string name="ai_list_source_default">Music Lite</string>
-    <string name="ai_list_source_dialog_body">Use another server that publishes the list, such as one you host. Leave the URL empty to use Music Lite\'s.</string>
+    <string name="ai_list_source_default">Nagham Music</string>
+    <string name="ai_list_source_dialog_body">Use another server that publishes the list, such as one you host. Leave the URL empty to use Nagham Music\'s.</string>
     <string name="ai_list_source_url_hint">Server URL</string>
     <string name="ai_list_source_url_placeholder" translatable="false">https://</string>
     <string name="ai_list_source_key_hint">Public key (optional)</string>
     <string name="ai_list_source_key_help">Only needed when the server signs the list with its own key</string>
     <string name="ai_list_source_invalid">Enter an https URL and, if given, a valid Ed25519 public key</string>
-    <string name="ai_list_source_reset">Use Music Lite\'s</string>
+    <string name="ai_list_source_reset">Use Nagham Music\'s</string>
     <string name="ai_hidden_title">Hidden for you</string>
     <string name="ai_hidden_summary">How many AI channels and artists were hidden</string>
     <string name="ai_hidden_none">Nothing hidden yet</string>

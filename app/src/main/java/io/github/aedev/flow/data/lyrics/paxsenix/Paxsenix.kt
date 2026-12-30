@@ -343,7 +343,7 @@ class Paxsenix(
             Request
                 .Builder()
                 .url("$PAXSENIX_BASE/apple-music/lyrics?id=$id")
-                .header("User-Agent", "MusicLite/${BuildConfig.VERSION_NAME}")
+                .header("User-Agent", "NaghamMusic/${BuildConfig.VERSION_NAME}")
                 .build()
         val body =
             try {

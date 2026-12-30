@@ -57,7 +57,7 @@ class UnisonLyricsProvider(
                     Request
                         .Builder()
                         .url(url)
-                        .header("User-Agent", "MusicLite/${BuildConfig.VERSION_NAME}")
+                        .header("User-Agent", "NaghamMusic/${BuildConfig.VERSION_NAME}")
                         .header("Accept", "application/json")
                         .build()
                 val body =

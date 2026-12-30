@@ -69,21 +69,19 @@ jobs:
             md5sum "$APK"
             sha256sum "$APK"
             echo
-            echo "== main screens present in dex =="
+            echo "== Arabic UI strings compiled into resources =="
+            "$BT/aapt2" dump resources "$APK" > /tmp/res.txt 2>/dev/null || true
+            for s in "المكتبة" "البحث" "التنزيلات" "نغم ميوزك" ; do
+              echo "$s : $(grep -c "$s" /tmp/res.txt || true) hits"
+            done
+            echo
+            echo "== dex =="
             rm -rf /tmp/dex && mkdir -p /tmp/dex
             unzip -o -q "$APK" 'classes*.dex' -d /tmp/dex
+            ls -l /tmp/dex | tail -n +2
             strings -a /tmp/dex/*.dex > /tmp/dex/all.txt
-            for c in \
-              io/github/aedev/flow/MainActivity \
-              io/github/aedev/flow/ui/screens/home/HomeScreenKt \
-              io/github/aedev/flow/ui/screens/search \
-              io/github/aedev/flow/ui/screens/library \
-              io/github/aedev/flow/ui/screens/settings \
-              io/github/aedev/flow/ui/screens/equalizer \
-              io/github/aedev/flow/player/EnhancedPlayerManager ; do
-              n=$(grep -c "$c" /tmp/dex/all.txt || true)
-              echo "$c : $n hits"
-            done
+            echo "MainActivity: $(grep -c 'io/github/aedev/flow/MainActivity' /tmp/dex/all.txt || true) hits"
+            echo "distinct app class refs: $(grep -o 'io/github/aedev/flow/[a-zA-Z0-9/_$]*' /tmp/dex/all.txt | sort -u | wc -l)"
           } | tee VERIFY-REPORT.txt
           sha256sum "$APK" > SHA256SUMS.txt
           md5sum "$APK" >> SHA256SUMS.txt
