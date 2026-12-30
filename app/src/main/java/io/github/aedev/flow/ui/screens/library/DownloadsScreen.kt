@@ -19,6 +19,7 @@ import androidx.compose.material.icons.filled.Checklist
 import androidx.compose.material.icons.filled.SelectAll
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.FolderOpen
+import androidx.compose.material.icons.outlined.MusicNote
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -120,6 +121,7 @@ fun DownloadsScreen(
         }
     }
     LaunchedEffect(viewModel) { viewModel.recovered.collect { snackbarHostState.showSnackbar(recoveredMessage(it)) } }
+    LaunchedEffect(viewModel) { viewModel.mp3Messages.collect { snackbarHostState.showSnackbar(it) } }
     DownloadsUndoEffect(viewModel, snackbarHostState)
     val deletePrompt = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) { }
     LaunchedEffect(viewModel) { viewModel.deleteConsent.collect { deletePrompt.launch(IntentSenderRequest.Builder(it).build()) } }
@@ -322,6 +324,10 @@ fun DownloadsScreen(
                     listOf(
                         FlowSelectionAction(Icons.Outlined.Delete, stringResource(R.string.action_delete)) {
                             delete(PendingDeletion(selectedIds, title = null))
+                        },
+                        FlowSelectionAction(Icons.Outlined.MusicNote, stringResource(R.string.action_convert_mp3)) {
+                            viewModel.convertToMp3(selectedIds)
+                            exitSelection()
                         },
                     ),
                 modifier = Modifier.align(Alignment.BottomCenter),

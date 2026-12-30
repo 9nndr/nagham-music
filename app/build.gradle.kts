@@ -413,6 +413,9 @@ dependencies {
     implementation(libs.androidx.tracing)
     baselineProfile(project(":benchmark"))
 
+    // MP3 export: LAME in pure Java (jump3r), so no native library and no extra APK weight.
+    implementation("de.sciss:jump3r:1.0.5")
+
     // Desugaring for older Android versions
     coreLibraryDesugaring(libs.desugar.jdk.libs.nio)
 

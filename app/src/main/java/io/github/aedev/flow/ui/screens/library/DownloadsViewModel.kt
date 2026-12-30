@@ -9,6 +9,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
+import io.github.aedev.flow.R
+import io.github.aedev.flow.data.export.Mp3Exporter
 import io.github.aedev.flow.data.local.PlayerPreferences
 import io.github.aedev.flow.data.local.dao.DownloadCollectionSummary
 import io.github.aedev.flow.data.local.entity.DownloadFileType
@@ -63,6 +65,7 @@ class DownloadsViewModel
         private val downloadController: DownloadController,
         private val collections: DownloadedCollections,
         private val preferences: PlayerPreferences,
+        private val mp3Exporter: Mp3Exporter,
         @param:ApplicationScope private val applicationScope: CoroutineScope,
     ) : ViewModel() {
         private val _uiState = MutableStateFlow(DownloadsUiState())
@@ -75,6 +78,30 @@ class DownloadsViewModel
         private val awaitingUndo = MutableStateFlow<Map<String, Boolean>>(emptyMap())
         private val hiddenIds = combine(pendingDeleteIds, awaitingUndo) { pending, undoable -> pending + undoable.keys }
         private val _deleted = MutableSharedFlow<Int>(extraBufferCapacity = 1)
+
+        private val _mp3Messages = MutableSharedFlow<String>(extraBufferCapacity = 2)
+
+        /** What the screen says once an MP3 export finishes. */
+        val mp3Messages: SharedFlow<String> = _mp3Messages.asSharedFlow()
+
+        /** Turns each selected song into an MP3 beside it; videos are left alone. */
+        fun convertToMp3(ids: Set<String>) {
+            val tracks = _uiState.value.downloadedMusic.filter { it.track.videoId in ids }
+            if (tracks.isEmpty()) {
+                _mp3Messages.tryEmit(context.getString(R.string.mp3_export_nothing))
+                return
+            }
+            viewModelScope.launch {
+                val done = tracks.count { track -> runCatching { mp3Exporter.export(track.filePath) }.getOrNull() != null }
+                _mp3Messages.emit(
+                    if (done > 0) {
+                        context.getString(R.string.mp3_export_done, done, tracks.size)
+                    } else {
+                        context.getString(R.string.mp3_export_failed)
+                    },
+                )
+            }
+        }
 
         /** How many downloads a delete just took off the lists, for the screen to offer Undo. */
         val deleted: SharedFlow<Int> = _deleted.asSharedFlow()

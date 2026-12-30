@@ -309,6 +309,10 @@
     <string name="empty_offline_body">Your downloaded %1$s will appear here.\nEnjoy your content even without internet.</string>
     <string name="action_go_to_home">Go to Home</string>
     <string name="action_delete">Delete</string>
+    <string name="action_convert_mp3">Convert to MP3</string>
+    <string name="mp3_export_done">Saved %1$d of %2$d songs as MP3</string>
+    <string name="mp3_export_failed">Could not convert to MP3</string>
+    <string name="mp3_export_nothing">Select downloaded songs first</string>
     <string name="downloads_title">Downloads</string>
     <string name="download_deleted">Download deleted</string>
     <string name="action_undo">Undo</string>

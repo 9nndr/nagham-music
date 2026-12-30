@@ -53,6 +53,10 @@
     <string name="tab_music">الموسيقى</string>
     <string name="action_go_to_home">رجوع للقائمة الرئيسية</string>
     <string name="action_delete">حذف</string>
+    <string name="action_convert_mp3">تحويل إلى MP3</string>
+    <string name="mp3_export_done">تم حفظ %1$d من %2$d أغنية بصيغة MP3</string>
+    <string name="mp3_export_failed">تعذّر التحويل إلى MP3</string>
+    <string name="mp3_export_nothing">اختر أغاني محمّلة أولاً</string>
     <string name="downloads_title">التحميلات</string>
     <string name="download_deleted">التحميلات المحذوفه</string>
     <string name="action_undo">تراجع</string>
