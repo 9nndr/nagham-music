@@ -372,13 +372,8 @@ fun FlowApp(
                                 account = profileSwitchViewModel.topBarAccount,
                                 onOpenNotifications = { navController.navigate("notifications") },
                                 onOpenSettings = { navController.navigate("settings") },
-                                profileAction = { withSettings ->
-                                    ProfileTopBarAction(
-                                        withSettings = withSettings,
-                                        onOpenSettings = { navController.navigate("settings") },
-                                        onOpenSettingsPage = mediaNavigator::openSettings,
-                                        viewModel = profileSwitchViewModel,
-                                    )
+                                profileAction = { _ ->
+                                    // Profile switcher button & sheet permanently removed.
                                 },
                             ) {
                                 CompositionLocalProvider(

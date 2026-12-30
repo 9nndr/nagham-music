@@ -84,31 +84,7 @@ fun ProfileTopBarAction(
     onOpenSettingsPage: (SettingsTarget) -> Unit,
     viewModel: ProfileSwitchViewModel,
 ) {
-    val context = LocalContext.current
-    val state by viewModel.state.collectAsStateWithLifecycle()
-    val running = state?.profiles?.firstOrNull { it.id == viewModel.runningId } ?: return
-    var open by rememberSaveable { mutableStateOf(false) }
-    val description =
-        stringResource(
-            if (withSettings) R.string.profiles_action_settings_description else R.string.profiles_action_description,
-            running.displayName(context),
-        )
-
-    IconButton(onClick = { open = true }, modifier = Modifier.semantics { contentDescription = description }) {
-        ProfileAvatar(running, size = TopBarAvatarSize)
-    }
-
-    if (open) {
-        ProfileSwitchSheet(
-            profiles = state?.profiles.orEmpty(),
-            runningId = viewModel.runningId,
-            onSwitch = viewModel::switchTo,
-            onAdd = { onOpenSettingsPage(SettingsTarget(SettingsDestination.PROFILE_EDIT)) },
-            onManage = { onOpenSettingsPage(SettingsTarget(SettingsDestination.PROFILES)) },
-            onDismiss = { open = false },
-            onOpenSettings = onOpenSettings.takeIf { withSettings },
-        )
-    }
+    // Profile switcher avatar and bottom sheet permanently removed.
 }
 
 @Composable

@@ -43,6 +43,10 @@ jobs:
             echo "No KEYSTORE_B64 secret found; Gradle will sign release APK with debug key so it installs directly."
           fi
 
+      - name: Run Radio unit tests
+        run: |
+          ./gradlew :app:testFossDebugUnitTest --tests 'io.github.aedev.flow.player.RadioArtistScopeTest' --no-daemon
+
       - name: Build arm64-v8a Release APK
         env:
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
